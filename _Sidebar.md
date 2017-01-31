@@ -3,7 +3,6 @@
 * [[Install and connect]]
 
 ## Data definition
-* [[Relational data model]]
 * [[Create a table]]
 * [[Data types]]
 * [[Foreign keys]]
@@ -30,6 +29,7 @@
 * [[Distributed computing]]
 
 ## Principles 
+* [[Relational data model]]
 * [[Entity integrity]]
 * [[Normalization]]
 * [[Use of primary attributes]]
