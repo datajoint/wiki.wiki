@@ -8,6 +8,7 @@
 * [[Foreign keys]]
 * [[Part tables]]
 * [[Dropping tables and schemas]]
+* [[Diagrams]]
 
 ## Inserting and deleting
 * [[Inserting]]
