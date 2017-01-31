@@ -18,7 +18,7 @@ No configuration found. Use dj.config to configure and save the configuration.
 ```
 
 You may now set the database credentials:
-```
+```python
 In [2]: dj.config['database.host'] = "alicelab.datajoint.io"
 In [3]: dj.config['database.user'] = "alice"
 In [4]: dj.config['database.password'] = "haha not my real password"
