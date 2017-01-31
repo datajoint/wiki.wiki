@@ -1,1 +1,1 @@
-Welcome to the dj-wiki wiki!
+Welcome to the DataJoint wiki!
