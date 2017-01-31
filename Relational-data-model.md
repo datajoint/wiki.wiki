@@ -9,3 +9,5 @@ The relational data model relies on a few basic concepts.  These concepts may be
 1. Related base relations are organized into named groups called *schemas*.
 1. Other relations are *derived relations*: they are formed by applying *relational operators* to other relations.
 1. Each relation (whether base or derived) has a primary key: a subset of its attributes that uniquely distinguish tuples in the relation. 
+
+## Terminology
