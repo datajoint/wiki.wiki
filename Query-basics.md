@@ -1,0 +1,1 @@
+All queries have the form `rel.fetch()` where `rel` is a relation object and `fetch` is one of several fetching methods. 
