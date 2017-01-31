@@ -1,15 +1,16 @@
 ## Database access
-This section pertains to system administrators rather than regular DataJoint users.
-
-If you are collaborating with a team who already use DataJoint, simply request your database credentials and skip this section.
+This section pertains to system administrators rather than regular DataJoint users.  We advise that you turn to an IT professional for configuring your server, especially for a large distributed team. However, numerous online resources exist to help you accomplish this task.  If you are collaborating with a team who already use DataJoint, simply request your database credentials and skip this section.
 
 ## Hosting the database server
-DataJoint relies on a MySQL-compatible database server (e.g. [MySQL](https://www.mysql.com/), [MariaDB](mariadb.org), [Amazon Aurora](https://aws.amazon.com/rds/aurora/)) for all its data operations. We advise that you turn to an IT professional for configuring your server, especially for a large distributed team. However, numerous online resources exist to help you accomplish this task.
+DataJoint relies on a MySQL-compatible database server (e.g. [MySQL](https://www.mysql.com/), [MariaDB](mariadb.org), [Amazon Aurora](https://aws.amazon.com/rds/aurora/)) for all its data operations. 
 
 The first decision you need to make is where this server will be hosted and how it will be administered. The server may be hosted on your personal computer or on a dedicated machine in your lab. Increasingly, many teams make use of cloud-hosted database services such as Amazon's RDS, which allow great flexibility and easy administration.
 
+## Docker
+A docker image is available for a MySQL server configured to work with DataJoint: https://github.com/datajoint/mysql-docker
+
 ## Database server configuration
-Typical default configurations of MySQL servers is not adequate and needs to be adjusted to allow for stricter data checks and larger data packet sizes.
+Typical default configurations of MySQL servers is not adequate and needs to be adjusted to allow for stricter data checks and larger data packet sizes.  For reference, please see the `my.cnf` used in our MySQL docker container: https://github.com/datajoint/mysql-docker
 
 ## User account and privileges
 
