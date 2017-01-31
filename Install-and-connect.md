@@ -9,7 +9,7 @@ DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https:
 pip3 install datajoint
 ```
 
-The first time you import datajoint, it will prompt you that there is no configuration file:
+When importing for the first time, datajoint will prompt that there is no configuration file:
 
 ```python
 In [1]: import datajoint as dj
@@ -38,12 +38,21 @@ Edit the configuration file to specify the connection credentials: host, port, u
     "database.port": 3306,
     "database.user": "alice",
     "database.password": "not my real password haha",
-    "display.width": 14,
+    "database.reconnect": false,
     "connection.init_function": null,
     "safemode": true,
-    "database.reconnect": false,
     "loglevel": "INFO",
+    "display.width": 14,
     "display.limit": 7
 }
 ```
-You may leave the password `null`, it which case you will be prompted to enter the password at every connection.
+You may leave the user or the password as `null`, in which case you will be prompted to enter them each time you attempt to connect.
+
+Restart the python kernel to reimport datajoint:
+```python3
+In [1]: import datajoint
+DataJoint 0.4.9 (February 1, 2017)
+Loading local settings from dj_local_conf.json
+```
+
+You are set!
