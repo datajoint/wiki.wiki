@@ -50,3 +50,4 @@
 * [[Design alteration]]
 * [[Logs]]
 * [[Access management]]
+* [[Troubleshooting]]
