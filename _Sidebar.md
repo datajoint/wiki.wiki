@@ -19,8 +19,9 @@
 * [[Relation U]]
 
 ## Computation
-* [[Automatic computation]]
+* [[Automated tables]]
 * [[Custom key sources]]
+* [[Distributed computing]]
 
 ## Principles 
 * [[Entity integrity]]
@@ -31,7 +32,7 @@
 * [[1:1 relationships]]
 * [[1:N relationships]]
 * [[M:N relationships]]
-* [[Parameterization of computations]]
+* [[Parameterized computations]]
 * [[Data versioning]]
 * [[Specialization]]
 * [[Directed graphs]]
