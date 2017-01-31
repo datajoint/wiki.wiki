@@ -3,6 +3,7 @@
 * [[Install and connect]]
 
 ## Data definition
+* [[Create a schema]]
 * [[Create a table]]
 * [[Data types]]
 * [[Foreign keys]]
