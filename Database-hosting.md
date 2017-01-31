@@ -22,7 +22,7 @@ CREATE USER 'alice'@'%' IDENTIFIED BY 'alices-secret-password';
 
 Teams that use DataJoint typically divide their data into schemas grouped together by common prefixes. For example, a lab may have a collection of schemas that begin with `common_`. Some common processing may be organized into several schemas that begin with `pipeline_`. Typically each user has all privileges to schemas that begin with her username.
 
-For example, `alice` may have privileges to select and insert data from the `common` schemas (but not create new tables), and have all privileges to the pipeline schemas.
+For example, `alice` may have privileges to select and insert data from the common schemas (but not create new tables), and have all privileges to the pipeline schemas.
 
 Then the SQL code to grant her priviges might look like
 
