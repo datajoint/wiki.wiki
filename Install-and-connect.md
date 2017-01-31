@@ -1,5 +1,20 @@
 ## MATLAB 
 
+1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your work directory
+2. Add the path the following lines to your `startup.m`:
+```matlab
+addpath <datajont-matlab>
+run <datajoint-matlab>/mym/mymSetup.m
+setenv DJ_USER alice
+setenv DJ_HOST alicelab.datajoint.io
+setenv DJ_PASS 'haha not my real password'
+```
+
+Here `<datajoint-matlab>` is the work directory where you save `datajoint-matlab`.
+
+If you do not know how `startup.m` works, please read ... and make sure that it executes at the start of your matlab session.
+
+The last three lines set the environment variables with the log-in credentials.  Replace them with your information.  The system environment variables may be set in the conventional system configuration files and omitted from `startup.m`. 
 
 
 ## Python
