@@ -6,14 +6,12 @@
 * [[Create a schema]]
 * [[Create a table]]
 * [[Data types]]
+* [[Insert]]
 * [[Foreign keys]]
 * [[Part tables]]
+* [[Delete]]
 * [[Dropping tables and schemas]]
 * [[Diagrams]]
-
-## Inserting and deleting
-* [[Inserting]]
-* [[Deleting]]
 
 ## Queries
 * [[Query basics]]
