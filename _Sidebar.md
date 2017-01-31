@@ -5,10 +5,16 @@
 ## Data definition
 * [[Relational data model]]
 * [[Create a table]]
+* [[Data types]]
 * [[Foreign keys]]
 * [[Part tables]]
+* [[Dropping tables and schemas]]
 
-## Data queries
+## Inserting and deleting
+* [[Inserting]]
+* [[Deleting]]
+
+## Queries
 * [[Query basics]]
 * [[Operators]]
   * [[Restriction]]
@@ -33,6 +39,13 @@
 * [[1:N relationships]]
 * [[M:N relationships]]
 * [[Parameterized computations]]
-* [[Data versioning]]
+* [[Versions]]
 * [[Specialization]]
 * [[Directed graphs]]
+
+## Maintenance
+* [[Synchronization]]
+* [[Migration]]
+* [[Design alteration]]
+* [[Logs]]
+* [[Access management]]
