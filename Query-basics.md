@@ -30,36 +30,4 @@ You can preview the contents of the relation in Python, Jypiter Notebook, or MAT
 
 To "fetch" means to transfer the data represented by the relation object into the workspace of the host language.  
 
-All queries have the form `rel.fetch()` where `rel` is a relation object and `fetch` is one of several variants of fetch methods.  
-
-
-# Fetching in MATLAB
-## Entire relation
-The following command retrieves all data from the relation in the form of a column array of type [`struct`](https://www.mathworks.com/help/matlab/ref/struct.html).
-```matlab
-% matlab
-data = rel.fetch('*');
-```
-
-## As separate variables 
-...
-## Primary key values
-...
-
-# Fetching in Python
-## Entire relation
-The following statement retrieves the entire relation in the form [`numpy.recarray`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.recarray.html)
-```python
-# python
-data = rel.fetch()
-```
-To retrieve the data as a list of `dict`s:
-```python
-# python
-data = rel.fetch.as_dict()
-```
-
-## As separate variables 
-...
-## Primary key values
-...
+All queries have the form `rel.fetch()` where `rel` is a relation object and `fetch` is one of several variants of fetch methods, which are described in [[Fetching]].
