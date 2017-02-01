@@ -1,5 +1,6 @@
-## MATLAB 
+(These instructions are for the upcoming release of datajoint -- Feb 2, 2017)
 
+## MATLAB 
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your work directory
 2. Add the path the following lines to your `startup.m`:
 ```matlab
