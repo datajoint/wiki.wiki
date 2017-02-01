@@ -4,13 +4,13 @@
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
 2. Add the path the following lines to your `startup.m`:
 ```matlab
-run '/datajoint-path/setupDataJoint'
+run '/home/user/datajoint/datajoint-matlab/setupDataJoint'
 setenv DJ_USER alice
 setenv DJ_HOST alicelab.datajoint.io
 setenv DJ_PASS 'haha not my real password'
 ```
 
-Here `datajoint-path` is the work directory where you save `datajoint-matlab`.
+Here `/home/user/datajoint` is the work directory where you saved `datajoint-matlab`.  Replace it with your own installation path.
 
 If you do not know how `startup.m` works, please read [Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.
 
