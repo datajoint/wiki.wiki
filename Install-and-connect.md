@@ -4,7 +4,7 @@
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
 2. Add the path the following lines to your `startup.m`:
 ```matlab
-run '/home/user/datajoint/datajoint-matlab/setupDJ'
+run '/home/user/datajoint/datajoint-matlab/setupDJ.m'
 setenv DJ_USER alice
 setenv DJ_HOST alicelab.datajoint.io
 setenv DJ_PASS 'haha not my real password'
