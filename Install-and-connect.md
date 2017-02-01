@@ -13,7 +13,7 @@ setenv DJ_PASS 'haha not my real password'
 
 Here `<datajoint-matlab>` is the work directory where you save `datajoint-matlab`.
 
-If you do not know how `startup.m` works, please read ... and make sure that it executes at the start of your matlab session.
+If you do not know how `startup.m` works, please read [Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.
 
 The last three lines set the environment variables with the log-in credentials.  Replace them with your information.  The system environment variables may be set in the conventional system configuration files and omitted from `startup.m`. 
 
