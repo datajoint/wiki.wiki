@@ -15,6 +15,7 @@
 
 ## Queries
 * [[Query basics]]
+* [[Fetching]]
 * [[Operators]]
   * [[Restriction]]
   * [[Join]]
