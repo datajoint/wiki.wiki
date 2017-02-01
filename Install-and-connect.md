@@ -14,7 +14,7 @@ Here `/home/user/datajoint` is the work directory where you saved `datajoint-mat
 
 If you do not know how `startup.m` works, please read [Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.
 
-The last three lines set the environment variables with the log-in credentials.  Replace them with your information.  The system environment variables may be set in the conventional system configuration files and omitted from `startup.m`. 
+The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
 
 
 ## Python
