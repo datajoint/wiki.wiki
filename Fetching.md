@@ -1,4 +1,5 @@
 Data queries in DataJoint comprise two distinct steps:
+
 1. Construct the relation `rel` to contain the required data  
 2. Fetch the data into the workspace of the host language
 
