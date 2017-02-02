@@ -28,7 +28,7 @@ The following statement retrieves the entire relation as a [`numpy.recarray`](ht
 data = rel.fetch()
 ```
 
-To retrieve the data as a list of `dict`s:
+To retrieve the data as a list of `dict`:
 ```python
 data = rel.fetch.as_dict()
 ```
