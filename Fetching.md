@@ -33,6 +33,14 @@ To retrieve the data as a list of `dict`:
 data = rel.fetch.as_dict()
 ```
 
+Furthermore, the `fetch` object can be used as a generator for loops:
+```python
+for row in rel.fetch:
+   # row is a dict
+```
+
+
+
 ## As separate variables 
 ...
 ## Primary key values
