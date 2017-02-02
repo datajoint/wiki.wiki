@@ -24,7 +24,7 @@ DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https:
 pip3 install datajoint
 ```
 
-The next thing you need to do is to configure the connection.  You can do so by using the module's `config` object.
+Next configure the connection through datajoint's `config` object:
 
 ```python
 In [1]: import datajoint as dj
