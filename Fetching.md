@@ -1,9 +1,7 @@
 Data queries in DataJoint comprise two distinct steps:
 
-1. Construct the relation `rel` to contain the required data  
-2. Fetch the data into the workspace of the host language
-
-Thus all data queries have the form `rel.fetch()` where `fetch` is one of several variants of fetch methods described in this section.
+1. Construct the relation `rel` to contain the required data -- this is described in [[Query basics]] and [[Operators]].
+2. Fetch the data into the workspace of the host language -- described in this section.
 
 ---
 
