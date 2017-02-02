@@ -22,7 +22,7 @@ data = rel.fetch('*');
 
 # Python
 ## Entire relation
-The following statement retrieves the entire relation in the form [`numpy.recarray`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.recarray.html)
+The following statement retrieves the entire relation as a [`numpy.recarray`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.recarray.html)
 
 ```python
 data = rel.fetch()
