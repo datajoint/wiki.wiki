@@ -1,5 +1,5 @@
 
-
+====
 # MATLAB
 ## Entire relation
 The following command retrieves all data from the relation in the form of a column array of type [`struct`](https://www.mathworks.com/help/matlab/ref/struct.html).
@@ -13,7 +13,7 @@ data = rel.fetch('*');
 ## Primary key values
 ...
 
-----
+====
 # Python
 ## Entire relation
 The following statement retrieves the entire relation in the form [`numpy.recarray`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.recarray.html)
