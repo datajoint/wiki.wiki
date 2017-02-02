@@ -29,6 +29,9 @@
 * [[Custom key sources]]
 * [[Distributed computing]]
 
+## Examples
+* [[Mysterious blobs]]
+
 ## Principles 
 * [[Relational data model]]
 * [[Entity integrity]]
@@ -42,7 +45,8 @@
 * [[Parameterized computations]]
 * [[Versions]]
 * [[Specialization]]
-* [[Directed graphs]]
+* [[Graphs]]
+* [[Groupings]]
 
 ## Maintenance
 * [[Synchronization]]
