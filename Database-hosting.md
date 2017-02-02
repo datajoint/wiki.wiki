@@ -4,7 +4,7 @@ This section pertains to system administrators rather than regular DataJoint use
 ## Hosting the database server
 DataJoint relies on a MySQL-compatible database server (e.g. [MySQL](https://www.mysql.com/), [MariaDB](mariadb.org), [Amazon Aurora](https://aws.amazon.com/rds/aurora/)) for all its data operations. 
 
-The first decision you need to make is where this server will be hosted and how it will be administered. The server may be hosted on your personal computer or on a dedicated machine in your lab. Increasingly, many teams make use of cloud-hosted database services such as Amazon's RDS, which allow great flexibility and easy administration.
+The first decision you need to make is where this server will be hosted and how it will be administered. The server may be hosted on your personal computer or on a dedicated machine in your lab. Increasingly, many teams make use of cloud-hosted database services such as [Amazon's RDS](https://aws.amazon.com/rds/), which allow great flexibility and easy administration.
 
 ## Docker
 A docker image is available for a MySQL server configured to work with DataJoint: https://github.com/datajoint/mysql-docker
