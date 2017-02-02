@@ -40,7 +40,7 @@ In [4]: dj.config['database.password'] = "haha not my real password"
 ```
 You may save the configuration in the local work directory with `dj.config.save_local()` or for all your projects in `dj.config.save_global()`.
 
-You may leave the user or the password as `None`, in which case you will be prompted to enter them for each connection.
+You may leave the user or the password as `None`, in which case you will be prompted to enter them manually for every session.
 
 Note that the system environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS` will overwrite the settings in the config file.  You can use them to set the connection credentials instead of config files.
 
