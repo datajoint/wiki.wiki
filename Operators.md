@@ -11,11 +11,12 @@ DataJoint implements a complete algebra of operators on relations:
 | operator | notation|
 |:--|:--|
 | restriction | `A & cond` |
-| difference  | `A - cond` |
-| join        | `A * B`    |
-| union       | `A + B`    |
-| projection  | `A.proj(...)` |
-| aggregation | `A.aggr(B, ...)` |
+| [difference](Restriction)  | `A - cond` | 
+| [join](Join)        | `A * B`    | a  |
+| [left join](Join)   | `A ** B` (python) and `A .* B` (MATLAB) |
+| [union](Union)       | `A + B`    | not yet implemented but rarely needed |
+| [projection](Projection)  | `A.proj(...)` |
+| [aggregation](Aggregation) | `A.aggr(B, ...)` |
 
 
 ## Principles of relational algebra
