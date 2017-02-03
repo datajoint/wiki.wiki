@@ -1,5 +1,6 @@
-## Restriction operator `&`
+## Restriction operators `&` and `-`;
 The restriction operator `A & cond` selects the subset of relation `A` that meet the condition `cond`. 
+Its negated counterpart `A - cond` selects the subset of relation `A` that does not meet the condition `cond`.
 
 The condition `cond` may be one of the following:
 * another relation,
@@ -16,12 +17,19 @@ Restrict example 1
 : Restriction with another relation
 ![Restriction with another relation](images/restrict-example1.png)
 
+: Difference from another relation
+![](images/diff-example1.png)
+
 Restrict example 2
 : Restriction with a relation with no common attributes
-
 ![Restriction with a relation with no common attributes](images/restrict-example2.png)
+
+: Difference from a relation with no common attributes.
+![](images/diff-example2.png)
+
 
 Restrict example 3
 : Restriction with an empty relation
-
 ![Restriction with an empty relation](images/restrict-example3.png)
+: Difference from an empty relation
+![](images/diff-example3.png)
