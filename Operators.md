@@ -9,7 +9,7 @@ DataJoint implements a complete algebra of operators on relations:
 |:--|:--|:--|
 | [restriction](Restriction) | `A & cond` |  The subset of relation `A` the meets condition `cond` |
 | [difference](Restriction)  | `A - cond` | The subset of relation `A` the does not meet condition `cond` |
-| [join](Join)        | `A * B`    | Combines all matching information in `A` and `B`  |
+| [join](Join)        | `A * B`    | Combines all matching information from `A` and `B`  |
 | [left join](Join)   | `A ** B` (Python) `A .* B` (MATLAB) |  Combines matching information from `B` into `A` | 
 | [union](Union)       | `A + B`    | All unique tuples from `A` and `B` |
 | [projection](Projection)  | `A.proj(...)` | Selects and renames attributes from `A` or computes new attributes |
