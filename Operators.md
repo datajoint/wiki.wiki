@@ -3,10 +3,7 @@
 
 Once a query is formed, the [`fetch`](Fetching) methods are used to bring the data into the MATLAB or Python workspace.  Since the expressions are only symbolic representations, repeated `fetch` calls may yield different results as the state of the database is modified.
 
-
-
 DataJoint implements a complete algebra of operators on relations:
-
 
 | operator | notation|
 |:--|:--|
@@ -22,7 +19,7 @@ DataJoint implements a complete algebra of operators on relations:
 ## Principles of relational algebra
 DataJoint's relational algebra improves upon the classical relational algebra and upon other query languages to simplify and enhance the construction and interpretation of precise and efficient data queries.
 
-The clarity of DataJoint's query expressions stems from the concept of *entity integrity*.  Entity integrity states that every relation must have a well-define *primary key*.  Normally, this concept is only applied to *base relation*, which store the data in the database.  DataJoint goes further by extending entity integrity to all relation, including *derived relations*.
+The clarity of DataJoint's query expressions stems from the concept of [entity integrity](Entity integrity).  Entity integrity states that every relation must have a well-defined *primary key*.  In other systems, this concept applies to *base relations*, which store the data in the database.  DataJoint extends entity integrity to *derived relations* too.
 
 
 1. **Purely relational**: Data are represented and manipulated in the form of *relations*.
