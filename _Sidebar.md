@@ -11,7 +11,7 @@
 * [[Part tables]]
 * [[Delete]]
 * [[Dropping tables and schemas]]
-* [[Diagrams]]
+* [[ERD]]
 
 ## Queries
 * [[Query basics]]
