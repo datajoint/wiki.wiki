@@ -26,7 +26,7 @@
 * [[Query examples]]
 
 ## Computation
-* [[Automated tables]]
+* [[Automatic computation]]
 * [[Custom key sources]]
 * [[Distributed computing]]
 
