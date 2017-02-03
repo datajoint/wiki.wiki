@@ -23,6 +23,8 @@ Example 3
 ![](images/join-example3.png)
 
 ### Left join 
+*Left joins are not yet implemented:* https://github.com/datajoint/datajoint-python/issues/264
+
 A modification of the join operator is the *left join*.  It is implemented as `A ** B` in Python and `A .* B` in MATLAB.
 The left join keeps all the tuples from `A` even in the absence of the matching tuples from `B`.  For tuples with no matches in `B`, the non-key attributes from `B` are filled with `NULL`s.
 
@@ -31,7 +33,7 @@ Example 4
 
 ![](images/outer-example1.png)
 
-W> The left join is the only operator that can introduce `NULL`s in the primary key of the result.  `NULL`s in primary attributes may produce unintuitive results in subsequent expressions.
+*Caution:* The left join is the only operator that can introduce `NULL`s in the primary key of the result.  `NULL`s in primary attributes may produce unintuitive results in subsequent expressions.
 
 ### Properties of join
 
