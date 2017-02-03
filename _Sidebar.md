@@ -51,7 +51,7 @@
 ## Maintenance
 * [[Synchronization]]
 * [[Migration]]
-* [[Design alteration]]
+* [[Modifying designs]]
 * [[Logs]]
 * [[Access management]]
 * [[Troubleshooting]]
