@@ -1,7 +1,7 @@
 ## Relational operators
-Queries have the form of expressions using operators to derive the desired relation.  The expressions themselves do not contain any data.  They represent the desired data symbolically.
+[[Queries]] have the form of expressions using operators to derive the desired relation.  The expressions themselves do not contain any data.  They represent the desired data symbolically.
 
-Once a query is formed, the `fetch` methods are used to bring the data into the MATLAB or Python workspace.  Since the expressions are only symbolic representations, repeated `fetch` calls may yield different results as the state of the database is modified.
+Once a query is formed, the [`fetch`](Fetching) methods are used to bring the data into the MATLAB or Python workspace.  Since the expressions are only symbolic representations, repeated `fetch` calls may yield different results as the state of the database is modified.
 
 
 
