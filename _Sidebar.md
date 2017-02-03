@@ -23,6 +23,7 @@
   * [[Union]]
   * [[Aggregate]]
 * [[Relation U]]
+* [[Query examples]]
 
 ## Computation
 * [[Automated tables]]
