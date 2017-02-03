@@ -49,7 +49,8 @@
 * [[Graphs]]
 * [[Groupings]]
 
-## Maintenance
+## Maintenance and utilities
+* [[Web interfaces]]
 * [[Synchronization]]
 * [[Migration]]
 * [[Modifying designs]]
