@@ -1,8 +1,7 @@
 ## Restriction operator `&`
+The restriction operator `A & cond` selects the subset of relation `A` that meet the condition `cond`. 
 
-The result of the restriction operator `A & cond` is a subset of the tuples from `A` that meet the condition `cond`. 
 The condition `cond` may be one of the following:
-
 * another relation,
 * a mapping (e.g. `dict` in Python or `struct` in MATLAB).
 * an expression in a character string.
