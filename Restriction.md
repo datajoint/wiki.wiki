@@ -15,15 +15,14 @@ When restricting relation `A` with another relation `A & B`, the two relations m
 
 Restrict example 1
 : Restriction with another relation
-[[blob/master/images/restrict-example1.png]]
 ![Restriction with another relation](images/restrict-example1.png)
 
 Restrict example 2
 : Restriction with a relation with no common attributes
 
-![](images/restrict-example2.png)
+![Restriction with a relation with no common attributes](images/restrict-example2.png)
 
 Restrict example 3
 : Restriction with an empty relation
 
-![](images/restrict-example3.png)
+![Restriction with an empty relation](images/restrict-example3.png)
