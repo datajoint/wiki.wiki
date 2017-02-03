@@ -7,8 +7,8 @@ Once a query is formed, the `fetch` methods are used to bring the data into the 
 
 DataJoint implements a complete algebra of operators on relations:
 
-{title="Summary of relational operators"}
-| operator | notation
+
+| operator | notation|
 |:--|:--|
 | restriction | `A & cond` |
 | difference  | `A - cond` |
