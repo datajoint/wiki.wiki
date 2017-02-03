@@ -7,7 +7,7 @@ DataJoint implements a complete algebra of operators on relations:
 
 | operator | notation|
 |:--|:--|
-| restriction | `A & cond` |
+| [restriction](Restriction) | `A & cond` |
 | [difference](Restriction)  | `A - cond` | 
 | [join](Join)        | `A * B`    | a  |
 | [left join](Join)   | `A ** B` (python) and `A .* B` (MATLAB) |
