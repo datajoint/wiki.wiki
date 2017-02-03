@@ -10,7 +10,7 @@
 * [[Foreign keys]]
 * [[Part tables]]
 * [[Delete]]
-* [[Dropping tables and schemas]]
+* [[Dropping]]
 * [[ERD]]
 
 ## Queries
