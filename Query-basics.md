@@ -10,7 +10,7 @@ rel = experiment.Session;       % in Matlab the constructor does not require par
 # matlab or python
 rel = experiment.Session() 
 ```
-More generally, `rel` may be a *derived relation* constructed as an expression using [Operators](relational operators).
+More generally, `rel` may be a *derived relation* constructed as an expression using [relational operators](Operators).
 
 For example, the following relation contains information about all experiments and scans for mouse 102:
 ```matlab
