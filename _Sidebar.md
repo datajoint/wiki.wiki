@@ -16,9 +16,6 @@
 ## Queries
 * [[Query basics]]
 * [[Fetching]]
-* [[Relational algebra]]
-  * [[Matching tuples]]
-  * [[Join compatibility]]
 * [[Operators]]
   * [[Restriction]]
   * [[Join]]
