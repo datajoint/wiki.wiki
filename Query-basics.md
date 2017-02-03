@@ -23,7 +23,7 @@ rel = experiment.Session * experiment.Scan & 'animal_id = 102';
 rel = experiment.Session() * experiment.Scan() & 'animal_id = 102'
 ```
 
-You can preview the contents of the relation in Python, Jypiter Notebook, or MATLAB by simply display the object:
+You can preview the contents of the relation in Python, Jupyter Notebook, or MATLAB by simply display the object:
 
 << FIGURE >>
 
