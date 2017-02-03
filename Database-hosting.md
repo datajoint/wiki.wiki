@@ -6,7 +6,7 @@ DataJoint relies on a MySQL-compatible database server (e.g. [MySQL](https://www
 
 The first decision you need to make is where this server will be hosted and how it will be administered. The server may be hosted on your personal computer or on a dedicated machine in your lab. Increasingly, many teams make use of cloud-hosted database services such as [Amazon RDS](https://aws.amazon.com/rds/), which allow great flexibility and easy administration.
 
-Upcoming https://hub.datajoint.io: Vathes LLC has recently been awarded a grant to provide a hosting service for DataJoint pipelines. This service will simplify the setup for labs who wish to host their data pipelines in the cloud. 
+Hosting on https://hub.datajoint.io  In early 2017, Vathes LLC was awarded a grant to provide a hosting service for DataJoint pipelines. This service will simplify the setup for labs who wish to host their data pipelines in the cloud. This common hub will allow sharing and executing data pipelines.
 
 ## Docker
 A docker image is available for a MySQL server configured to work with DataJoint: https://github.com/datajoint/mysql-docker
