@@ -47,4 +47,13 @@ Note that the system environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS` w
 You are set!
 
 # Change the database password
-To change the password, use the `dj.set_password` (Python) or `dj.setPassword` (MATLAB) command ([MATLAB Issue #66](https://github.com/datajoint/datajoint-matlab/issues/66)).
+### MATLAB
+```
+>> dj.setPassword
+```
+([MATLAB Issue #66](https://github.com/datajoint/datajoint-matlab/issues/66)).
+
+### Python
+```
+>>> dj.set_password()
+```
