@@ -1,6 +1,6 @@
 (These instructions are for the upcoming release of datajoint -- Feb 2, 2017)
 
-## MATLAB 
+# MATLAB 
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
 2. Add the path the following lines to your `startup.m`:
 ```matlab
@@ -17,7 +17,7 @@ If you do not know how `startup.m` works, please read [Mathworks documentation](
 The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
 
 
-## Python
+# Python
 DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https://pypi.python.org/pypi/datajoint):
 
 ```
@@ -45,3 +45,6 @@ You may leave the user or the password as `None`, in which case you will be prom
 Note that the system environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS` will overwrite the settings in the config file.  You can use them to set the connection credentials instead of config files.
 
 You are set!
+
+# Change the database password
+To change the password, use the `dj.set_password` (Python) or `dj.setPassword` (MATLAB) command [MATLAB Issue #66](https://github.com/datajoint/datajoint-matlab/issues/66). 
