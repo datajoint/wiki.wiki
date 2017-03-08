@@ -63,4 +63,6 @@ Now update the `DJ_PASS` environment variable in your `startup.m` (or your envir
 ```
 Now update 
 ```python
-dj.config['database.password'] = 'my# and save the configuration as described above.
+dj.config['database.password'] = 'my#cool!new*psswrd'
+```
+and save the configuration, as described above, in a local or global file.  Or, alternatively, update the `DJ_PASS` environment variable.
