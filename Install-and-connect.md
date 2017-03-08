@@ -55,10 +55,12 @@ You are set!
 ```
 >> dj.setPassword('my#cool!new*psswrd')
 ```
-Now update the `DJ_PASS` environment variable in your `startup.m` (or your environment) for the next MATLAB session.
+Now update the `DJ_PASS` environment variable in your `startup.m` (or your environment) for subsequent MATLAB sessions.
 
 ### Python
 ```
 >>> dj.set_password()
 ```
-Now update the `dj.config['database.password']` and save the configuration as described above.
+Now update 
+```python
+dj.config['database.password'] = 'my# and save the configuration as described above.
