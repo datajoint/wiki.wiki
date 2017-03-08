@@ -46,10 +46,12 @@ You are set!
 # Change the database password
 ### MATLAB
 ```
->> dj.setPassword('my#new*passwrod')
+>> dj.setPassword('my#cool!new*psswrd')
 ```
+Now update the `DJ_PASS` environment variable in your `startup.m` (or your environment) for the next MATLAB session.
 
 ### Python
 ```
 >>> dj.set_password()
 ```
+Now update the `dj.config['database.password']` and save the configuration as described above.
