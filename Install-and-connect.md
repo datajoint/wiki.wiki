@@ -65,4 +65,4 @@ Now update
 ```python
 dj.config['database.password'] = 'my#cool!new*psswrd'
 ```
-and save the configuration, as described above, in a local or global file.  Or, alternatively, update the `DJ_PASS` environment variable.
+and save the configuration as described above or, alternatively, update the `DJ_PASS` environment variable with the new password.
