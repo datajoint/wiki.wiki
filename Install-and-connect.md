@@ -13,6 +13,13 @@ Here `/home/user/datajoint` is the work directory where you saved `datajoint-mat
 
 The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
 
+Verify that you have the latest version (3.0.0 or above):
+```matlab
+>> dj.version
+
+DataJoint version 3.0.0
+```
+
 
 # Python
 DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https://pypi.python.org/pypi/datajoint):
