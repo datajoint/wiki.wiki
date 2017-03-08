@@ -4,7 +4,7 @@ In the simplest case, `rel` is a *base relation* representing a table in the dat
 For example, we can instantiate the `experiment.Session` base relation as
 ```matlab
 % matlab
-rel = experiment.Session;       % in Matlab the constructor does not require parentheses ()
+rel = experiment.Session;       % in Matlab, constructors do not require parentheses ()
 ```
 ```python
 # matlab or python
