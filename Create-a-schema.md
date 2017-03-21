@@ -1,0 +1,42 @@
+## Relational Data Model
+DataJoint organizes data using the *Relational Data Model*.  This means that all data are stored in collections of simple tables or, in mathematical lingo, *relations*.  
+
+## Classes represent tables
+To make it easy to work with tables in MATLAB and Python, DataJoint programs create a separate class for each table.  Computer programmers refer to this concept as [*object-relational mapping*](https://en.wikipedia.org/wiki/Object-relational_mapping).  For example, the class `experiment.Subject` in MATLAB or Python may correspond to the table called `experiment.subject` on the database server.
+Users never need to see the database directly and interact with data in the database by creating and interacting with DataJoint classes.   
+
+## Schemas
+On the database server, related tables are grouped into a named collection called *database* or *schema*.  This allows organizing the data and controlling access by users.  Therefore, we need a way of associating DataJoint classes with their schema.  This way we may address tables as `schema.TableClassName`.  Before we create any tables, we must create a schema.
+
+## Creating a schema in MATLAB
+There are two equivalent ways to create a schema in MATLAB: manual and automated using the `dj.createSchema` script.  While `dj.createSchema` simplifies the process, the manual approach yields a better understand of what actually takes place.  Therefore, we list both approaches:
+
+### Creating a schema in MATLAB manually
+#### Step 1.  Create the database on the server.
+Use the following command to create a new database on the server:
+```matlab
+query(dj.conn, 'CREATE SCHEMA `alice_experiment`')
+```
+Note that you must have create privileges for the database name pattern (as described in [Database hosting]).  It is a common practice to grant all privileges to users to databases that begin with the username in addition to some shared databases.  Thus the user `alice` would be able to perform any work in any database that begins with `alice_`.
+
+#### Step 2.  Create the MATLAB package for your schema.
+Before you proceed, please be sure to understand:
+* how MATLAB **packages** work: https://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html 
+* how the MATLAB **search paths** work: https://www.mathworks.com/help/matlab/search-path.html.
+
+In your project directory, create the package folder, which must begin with a `+` sign.  For example, for the schema called `experiment`, you would create the folder `+experiment`.  Make sure that your project directory (the parent directory of your package folder) is added to the MATLAB search path. 
+
+#### Step 3.  Associate the package with the database schema
+In this step, we will tell DataJoint that all classes in the package folder `+experiment` will work with tables in the database schema `alice_experiment`. 
+
+In the `+experiment` folder, create the file `getSchema.m` with the following contents:
+```matlab
+function obj = getSchema
+persistent OBJ
+if isempty(OBJ)
+    OBJ = dj.Schema(dj.conn, 'experiment', 'alice_experiment');
+end
+OBJ = schemaObject;
+end
+```
+
