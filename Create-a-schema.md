@@ -11,7 +11,7 @@ On the database server, related tables are grouped into a named collection calle
 ## Creating a schema in MATLAB
 There are two equivalent ways to create a schema in MATLAB: manual and automated using the `dj.createSchema` script.  While `dj.createSchema` simplifies the process, the manual approach yields a better understand of what actually takes place.  Therefore, we list both approaches:
 
-### Creating a schema in MATLAB manually
+### Create a DataJoint schema in MATLAB manually
 #### Step 1.  Create the database on the server.
 Use the following command to create a new database on the server:
 ```matlab
@@ -40,3 +40,14 @@ OBJ = schemaObject;
 end
 ```
 
+This function returns a persistent object of type `dj.Schema`, establishing the link between the `experiment` package in MATLAB and the database `alice_experiment` on the database server.
+
+### Create a DataJoint schema in MATLAB automatically
+Alternatively, you can execute 
+```
+>> dj.createSchema
+```
+This automated script will walk you through the steps 1--3 above and will create the database, the package folder, and the `getSchema` function in that folder.
+
+## Creating a schema in Python
+TBD
