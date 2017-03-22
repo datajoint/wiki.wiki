@@ -21,7 +21,9 @@ start_date :  date   # date when joined the lab
 This will define the table with columns `username`, `full_name`, and `start_date`, in which `username` is the *primary key*.
 
 ## Primary key
-### What's a primary key
+### What's a primary key?
+In relations, tuples are not named or numbered.  Instead, they are distinguished and identified by the values of their attributes.  
+
 Each table must have exactly one [primary key](http://en.wikipedia.org/wiki/Primary_key): a subset of its attributes that uniquely identify each tuple in the table.  The database uses the primary key to prevent duplicate entries, to relate data across tables, and to accelerate data queries. The choice of the primary key will determine how you identify tuples. Therefore, make the primary key **short**, **expressive**, and **persistent**.
 For example, mice in our lab are assigned unique IDs. The mouse ID number of type `smallint` can serve as the primary key for the table `Mice`.
 
