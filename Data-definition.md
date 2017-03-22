@@ -18,6 +18,8 @@ full_name : varchar(255)
 start_date :  date   # date when joined the lab
 ```
 
+This will define the table with columns `username`, `full_name`, and `start_date`, in which `username` is the *primary key*.
+
 ## Primary key
 ### What's a primary key
 Each table must have exactly one [primary key](http://en.wikipedia.org/wiki/Primary_key): a subset of its attributes that uniquely identify each tuple in the table.  The database uses the primary key to prevent duplicate entries, to relate data across tables, and to accelerate data queries. The choice of the primary key will determine how you identify tuples. Therefore, make the primary key **short**, **expressive**, and **persistent**.
