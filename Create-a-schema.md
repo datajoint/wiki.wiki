@@ -66,6 +66,6 @@ It is a common practice to have a separate Python module for each schema.  There
 A **database** is collection of tables on the database server.  DataJoint users do not interact with it directly.
 
 **A DataJoint schema** is 
-* a database on the data server containing tables with data *and* 
+* a database on the database server containing tables with data *and* 
 * a collection of classes (in MATLAB or Python) associated with the database, one class for each table.
 
