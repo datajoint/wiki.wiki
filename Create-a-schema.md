@@ -57,7 +57,7 @@ schema = dj.schema('alice_experiment', locals())
 ```
 This statement creates the database `alice_experiment` on the server.  The second argument of `dj.schema` is the contexts in which future table declarations will look for other classes; this argument will nearly always need to be simply `locals()`.
 
-The returned object `schema` will then serve as a decorator for DataJoint classes, as described in [Create tables].
+The returned object `schema` will then serve as a decorator for DataJoint classes, as described in [[Create tables]].
 
 It is a common practice to have a separate Python module for each schema.  Therefore, each such module has only one `dj.schema` object defined and is usually named `schema`.
 
