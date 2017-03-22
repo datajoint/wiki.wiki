@@ -33,6 +33,7 @@
 
 ## Examples
 * [[Mysterious blobs]]
+* [[Multipatch]]
 
 ## Principles 
 * [[Relational data model]]
