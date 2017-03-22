@@ -13,6 +13,7 @@ The relational data model was inspired by the concepts of *relations* in Set The
 
 # Data Tiers
 All tables in DataJoint fall into one of four categories or tiers
+
 | Tier | Description |
 |:-:|:--|
 |**Lookup** | General facts and settings of the data pipeline; the data are not generated during experiments. |
