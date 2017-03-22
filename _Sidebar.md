@@ -9,7 +9,6 @@
 * [[Data types]]
 * [[Insert]]
 * [[Foreign keys]]
-* [[Part tables]]
 * [[Delete]]
 * [[Drop]]
 * [[ERD]]
@@ -28,6 +27,7 @@
 
 ## Computation
 * [[Automatic computation]]
+* [[Part tables]]
 * [[Custom key sources]]
 * [[Distributed computing]]
 
