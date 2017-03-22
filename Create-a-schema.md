@@ -72,3 +72,6 @@ A **database** is collection of tables on the database server.  DataJoint users 
 In MATLAB, the collection of classes is organized as a package, i.e. a file folder starting with a `+`.
 
 In Python, the collection of classes is any set of classes decorated with the appropriate `schema` object, but almost always these are organized as a module.
+
+# Working with existing data
+What if the database already exists?  For example, what if we created the schema in Python but want to access the data from MATLAB or vice versa?  No problem.  Follow the same process for creating the schema and specify the existing database name.  We will show how to work with existing tables later.
