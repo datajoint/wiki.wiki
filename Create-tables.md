@@ -23,11 +23,36 @@ All tables in DataJoint fall into one of four categories or tiers
 
 Table tiers indicate to database administrators how valuable the data are. For example, manual data are most valuable. Computed data can always be deleted and recomputed.  Therefore, database administrators may opt not to back up computed data, for example, or to back up imported data less frequently than manual data.
 
-# Creating a table 
+# Defining a table 
 
-## Creating a table in MATLAB
-DataJoint for MATLAB provides the interactive script `dj.new` for creating a new table.  It will prompt to enter the new table's class name in the form `package.ClassName`.  This will create the file `+package/ClassName.m`
+## Defining a table in MATLAB
+DataJoint for MATLAB provides the interactive script `dj.new` for creating a new table.  It will prompt to enter the new table's class name in the form `package.ClassName`.  This will create the file `+package/ClassName.m`.
 
+For example, define the table `experiment.Person`
+```
+>> dj.new
+Enter <package>.<ClassName>: experiment.Person
+
+Choose table tier:
+  L=lookup
+  M=manual
+  I=imported
+  C=computed
+  P=part
+ (L/M/I/C/P) > M
+```
+This will create the file `+experiment/Person.m` with the following contents:
+```matlab
+%{
+# my newest table
+# add primary key here
+-----
+# add additional attributes
+%}
+
+classdef Person < dj.Manual
+end
+```
 
 ## Creating a table in Python
 
