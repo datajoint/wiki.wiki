@@ -16,7 +16,7 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
  * `float`:  a single-precision floating-point number.  Takes 4 bytes.  Single precision is sufficient for many measurements.  
  * `double`:  a double-precision floating-point number. Takes 8 bytes. Because equality comparisons are error-prone, neither `float` nor `double` should be used in primary keys. 
  * `decimal(N,F)`:  a fixed-point number with _N_ total decimal digits and _F_ fractional digits. This datatype is well suited to represent numbers whose magnitude is well defined and does not warrant the use of floating-point representation or requires precise decimal representations (e.g. dollars and cents). Because of its well-defined precision, `decimal` values can be used in equality comparison and be included in primary keys.
- * `longblob`: arbitrary MATLAB value (e.g. matrix, image, structure), up to 4  [GiB](http://en.wikipedia.org/wiki/Gibibyte) in size.  In Python, arbitrary numeric numpy array. 
+ * `longblob`: arbitrary MATLAB value (e.g. matrix, image, structure), up to 4  [GiB](http://en.wikipedia.org/wiki/Gibibyte) in size.  In Python, arbitrary numeric numpy array.  Numeric arrays are compatible between MATLAB and Python. 
 
 ## Less common (but supported)
  * `decimal(N,F) unsigned`: same as `decimal`, but limited to nonnegative values. 
