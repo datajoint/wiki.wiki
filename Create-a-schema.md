@@ -50,4 +50,12 @@ Alternatively, you can execute
 This automated script will walk you through the steps 1--3 above and will create the database, the package folder, and the `getSchema` function in that folder.
 
 ## Creating a schema in Python
-TBD
+To create a new schema in Python, use the `dj.schema` function:
+```python
+import datajoint as dj
+schema = dj.schema('alice_experiment', locals())
+```
+This statement creates the database `alice_experiment` on the server.  
+The second argument of `dj.schema` is the contexts in which future table declarations will look for other classes; this argument will nearly always need to be simply `locals()`.
+
+The returned object `schema` will then server as a decorator for DataJoint classes, as described in [Create tables].
