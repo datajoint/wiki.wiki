@@ -12,7 +12,7 @@ The relational data model was inspired by the concepts of *relations* in Set The
 | *table* | *relation*, *relvar* |
 
 # Data Tiers
-All tables in DataJoint fall into one of four categories or tiers
+DataJoint categorizes each table into one of the following *tiers*:
 
 | Tier | Description |
 |:-:|:--|
