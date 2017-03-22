@@ -10,3 +10,12 @@ The relational data model was inspired by the concepts of *relations* in Set The
 | *row* | *tuple* |
 | *column* or *field* | *attribute* |
 | *table* | *relation*, *relvar* |
+
+# Data Tiers
+All tables in DataJoint fall into one of four categories or tiers
+* **Lookup**: general facts and settings of the data pipeline; the data are not generated during experiments.
+* **Manual**: data entered manually or by third-party software 
+* **Imported**: data computed automatically by DataJoint classes based, in part, on external resources such as raw data storage. 
+* **Computed**: data computed automatically by DataJoint classes based on data already in the database.
+
+These tiers indicate to database administrators how important the data are. For example, manual data is most valuable. Computed data can always be deleted and recomputed.
