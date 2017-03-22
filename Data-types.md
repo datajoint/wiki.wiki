@@ -7,7 +7,7 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
  * `smallint unsigned`: a 16-bit positive integer, ranging from 0 to 65,535.
  * `int`: a 32-bit integer number, ranging from -2,147,483,648 to 2,147,483,647.  
  * `int unsigned`: a 32-bit positive integer, ranging from 0 to 4,294,967,295.
- * `enum`: one of several explicitly enumerated values specified as strings. Use this datatype instead of text strings to avoid spelling variations and to save storage space.  For example, for anesthesia, the datatype could be `enum("urethane","isoflurane","fentanyl")`.  Do not use enums in primary keys due to the difficulty of changing their definitions consistently in multiple tables.
+ * `enum`: one of several explicitly enumerated values specified as strings. Use this datatype instead of text strings to avoid spelling variations and to save storage space.  For example, for anesthesia, the datatype could be `enum("urethane", "isoflurane", "fentanyl")`.  Do not use enums in primary keys due to the difficulty of changing their definitions consistently in multiple tables.
  * `date`: date as `'YYYY-MM-DD'`.  
  * `time`: time as `'HH:MM:SS'`. 
  * `timestamp`: Date and time to the second as `'YYYY-MM-DD HH:MM:SS'`.  The default value may be set to `CURRENT_TIMESTAMP`.
