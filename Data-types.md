@@ -26,7 +26,7 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
  * `blob`: arbitrary MATLAB value, up to 64 [KiB](http://en.wikipedia.org/wiki/Kibibyte)
  * `tinyblob`: arbitrary MATLAB value, up to 256 bytes (actually smaller due to header info).
 
-## Not (yet) support
+## Not (yet) supported
  * `binary`
  * `text`
  * `longtext`
