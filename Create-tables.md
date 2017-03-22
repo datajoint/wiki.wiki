@@ -59,6 +59,8 @@ The important part is that the class inherits from the DataJoint class correspon
 
 The most important part of the table definition is the comment preceding the `classdef`.  DataJoint will parse this comment to define the table heading.
 
+The class will become usable after you edit this comment as described in [[Data definition]].
+
 ## Defining a table in Python
 To define a DataJoint table in Python:
 1. Define a class inheriting from the appropriate DataJoint class: `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`.
@@ -76,6 +78,8 @@ class Person(dj.Manual):
     # table definition goes here
     '''
 ```
+
+The class will become usable after you edit the `definition` property as described in [[Data definition]].
 
 ## Valid class names
 Note that in both MATLAB and Python, the class name has to follow the CamelCase compound word notation: it has to start with a capital letter and can contain only alphanumerical characters (no underscores).  For example, `TwoPhotonScan` is a valid class name but `Two_photon_Scan` or `twoPhotonScan` are not valid.
