@@ -28,5 +28,8 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
 
 ## Not (yet) support
  * `binary`
+ * `text`
+ * `longtext`
+ * `bit`
 
 For additional information about these datatypes, see http://dev.mysql.com/doc/refman/5.6/en/data-types.html
