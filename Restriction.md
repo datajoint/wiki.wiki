@@ -13,19 +13,19 @@ The condition `cond` may be one of the following:
 ## Restriction with a relation 
 When restricting relation `A` with another relation `A & B`, the two relations must be *join-compatible*.  The result will contain all tuples from `A` for which there exist a matching tuple in `B`. 
 
-###Restriction with another relation
+### Restriction with another relation
 ![Restriction with another relation](images/restrict-example1.png)
 
 Difference
 ![Difference from another relation](images/diff-example1.png)
 
-###Restriction with a relation with no common attributes
+### Restriction with a relation with no common attributes
 ![Restriction with a relation with no common attributes](images/restrict-example2.png)
 
 Difference
 ![Difference from another relation with no common attributes](images/diff-example2.png)
 
-###Restriction with an empty relation
+### Restriction with an empty relation
 ![Restriction with an empty relation](images/restrict-example3.png)
 Difference
 ![Difference from an empty relation](images/diff-example3.png)
