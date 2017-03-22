@@ -9,9 +9,9 @@ To help, here is a translation table:
 | Database Programming | Formal Relational Model |  
 |:--|:--|
 | *database* | *schema* | 
-| *row* | *tuple* |
-| *column* or *field* | *attribute* |
 | *table* | *relation*, *relvar* |
+| *column* or *field* | *attribute* |
+| *row* | *tuple* |
 
 # Data Tiers
 DataJoint categorizes each table into one of the following *tiers*:
