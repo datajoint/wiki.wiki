@@ -16,8 +16,8 @@ All tables in DataJoint fall into one of four categories or tiers
 
 | Tier | Description |
 |:-:|:--|
-|**Lookup** | General facts and settings of the data pipeline; the data are not generated during experiments. |
-|**Manual** | Data entered manually or by third-party software in the course of experiments. | 
+|**Lookup** | General facts and settings of the data pipeline; not specific to any experiment or dataset. |
+|**Manual** | Data entered manually or by third-party software. | 
 |**Imported** | Data computed automatically by DataJoint classes based, in part, on external resources such as raw data storage. |
 |**Computed** | data computed automatically by DataJoint classes based on data already in the database.|
 
