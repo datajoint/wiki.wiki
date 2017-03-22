@@ -103,7 +103,7 @@ Finally, `Experiment` contains the attribute `notes` of type `varchar(255)`.  Th
 Thus `Experiment` has attributes `exp_date`, `name`, and `notes`.
 You may confirm this by previewing the table's `heading`:
 
-```python
+```
 >>> Experiment().heading
 # daily experiments
 exp_date             : date                         # experiment date
@@ -113,7 +113,7 @@ notes=""             : varchar(255)                 # free notes about the exper
 ```
 You may also get a quick preview of the contents of the tables:
 
-```python
+```
 >>> Scientist()
 
 scientists in the lab
@@ -125,7 +125,7 @@ Carol
  (3 tuples)
 ```
 
-```python
+```
 >>>  Experiment()
 
 daily experiments
