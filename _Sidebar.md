@@ -33,6 +33,8 @@
 
 ## Examples
 * [[Mysterious blobs]]
+  * [[Mysterious blobs: MATLAB]]
+  * [[Mysterious blobs: Python]]
 * [[Multipatch]]
 
 ## Principles 
