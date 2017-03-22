@@ -36,7 +36,7 @@ persistent OBJ
 if isempty(OBJ)
     OBJ = dj.Schema(dj.conn, 'experiment', 'alice_experiment');
 end
-OBJ = schemaObject;
+obj = OBJ;
 end
 ```
 
