@@ -53,7 +53,32 @@ This will create the file `+experiment/Person.m` with the following contents:
 classdef Person < dj.Manual
 end
 ```
+`dj.new` adds a little bit of convenience while some users may create the classes from scratch manually.
 
-## Creating a table in Python
+The important part is that the class inherits from the DataJoint class corresponding to the correct table tier: `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`. 
+
+The most important part of the table definition is actually the comment preceding the `classdef`.  DataJoint will parse this comment to define the table heading.
+
+## Defining a table in Python
+To define a DataJoint table in Python:
+1. Define a class inheriting from the appropriate DataJoint class: `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`.
+2. Decorate the class with the schema object (See [[Create a schema]])
+3. Define the class property `definition` to define the table heading.
+
+For example, the following code defines the table `Person`:
+```python
+import datajoint as dj
+schema = dj.schema('alice_experiment', locals())
+
+@schema 
+class Person(dj.Manual):
+    definition = '''
+    # table definition goes here
+    '''
+```
+
+## Valid class names
+Note that in both MATLAB and Python, the class name has to follow the CamelCase compound word notation: it has to start with a capital letter and can contain only alphanumerical characters (no underscores).  For example, `TwoPhotonScan` is a valid class name but `Two_photon_Scan` or `twoPhotonScan` are not valid.
 
 ## Table definition
+Both MATLAB and Python use the same data definition language to define the table heading.
