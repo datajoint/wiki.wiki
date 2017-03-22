@@ -14,5 +14,6 @@ For example, the table for Persons may have the following definition:
 # Persons in the lab
 username :  varchar(16)   #  username in the database
 ---
-full_name : varchar(255)  # full name 
+full_name : varchar(255)   
+start_date :  date   # date when joined the lab
 ```
