@@ -25,6 +25,8 @@ DataJoint categorizes each table into one of the following *tiers*:
 
 Table tiers indicate to database administrators how valuable the data are. For example, manual data are most valuable. Computed data can always be deleted and recomputed.  Therefore, database administrators may opt not to back up computed data, for example, or to back up imported data less frequently than manual data.
 
+Furthermore, the classes for *imported* and *computed* tables have additional capabilities for automated processing as described in [[Computing]].
+
 # Defining a table 
 
 ## Defining a table in MATLAB
