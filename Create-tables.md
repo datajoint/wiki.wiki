@@ -13,9 +13,19 @@ The relational data model was inspired by the concepts of *relations* in Set The
 
 # Data Tiers
 All tables in DataJoint fall into one of four categories or tiers
-* **Lookup**: general facts and settings of the data pipeline; the data are not generated during experiments.
-* **Manual**: data entered manually or by third-party software 
-* **Imported**: data computed automatically by DataJoint classes based, in part, on external resources such as raw data storage. 
-* **Computed**: data computed automatically by DataJoint classes based on data already in the database.
+| Tier | Description |
+|:-:|:--|
+|**Lookup** | General facts and settings of the data pipeline; the data are not generated during experiments. |
+|**Manual** | Data entered manually or by third-party software in the course of experiments. | 
+|**Imported** | Data computed automatically by DataJoint classes based, in part, on external resources such as raw data storage. |
+|**Computed** | data computed automatically by DataJoint classes based on data already in the database.|
 
-These tiers indicate to database administrators how important the data are. For example, manual data is most valuable. Computed data can always be deleted and recomputed.
+Table tiers indicate to database administrators how valuable the data are. For example, manual data is most valuable. Computed data can always be deleted and recomputed.  Therefore, database administrators may opt not to back up computed data, for example.
+
+# Creating a table 
+
+## Creating a table in MATLAB
+
+## Creating a table in Python
+
+## Table definition
