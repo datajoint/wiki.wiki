@@ -4,7 +4,7 @@
 
 ## Data definition
 * [[Create a schema]]
-* [[Create a table]]
+* [[Create tables]]
 * [[Data types]]
 * [[Insert]]
 * [[Foreign keys]]
