@@ -4,7 +4,7 @@ Tables have rows and columns.  Each column has a name and a datatype.  Rows don'
 
 ## Lines in table definition
 The table definition consist of lines.  Each line can be one of the following:
-* The optional first line starting with a `#` provides a description of the table's purpose.
+* The optional first line starting with a `#` provides a description of the table's purpose. It may also be thought of as the table's long title.
 * A new attribute definition in the format `name = default : datatype  # comment`, where the default and the comment are optional. (See [[Data types]].)
 * The divider `---` (at least three dashes) separating primary key attributes above from non-primary attributes below.
 * A foreign key in the format `-> ReferencedTable`. (See [[Foreign keys]].)
