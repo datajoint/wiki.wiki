@@ -2,13 +2,13 @@
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
 2. If you do not know how `startup.m` works, please read [Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.  Then add the following lines to your `startup.m`:
 ```matlab
-run '/home/user/datajoint/datajoint-matlab/setupDJ.m'
+run '/datajoint-path/datajoint-matlab/setupDJ.m'
 setenv DJ_USER alice
 setenv DJ_HOST alicelab.datajoint.io
 setenv DJ_PASS 'haha not my real password'
 ```
 
-Here `/home/user/datajoint` is the work directory where you saved `datajoint-matlab`.  Replace it with your own installation path.  Or, if you use environment variables, update `DJ_PASS` in your environment with the new password.
+Here `datajoint-path` is the directory where you saved `datajoint-matlab`.  Replace it with your own installation path.  Or, if you use environment variables, update `DJ_PASS` in your environment with the new password.
 
 
 The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
