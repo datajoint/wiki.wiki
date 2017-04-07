@@ -8,8 +8,7 @@ setenv DJ_HOST alicelab.datajoint.io
 setenv DJ_PASS 'haha not my real password'
 ```
 
-Here `datajoint-path` is the directory where you saved `datajoint-matlab`.  Replace it with your own installation path.  Or, if you use environment variables, update `DJ_PASS` in your environment with the new password.
-
+Here `datajoint-path` is the directory where you saved `datajoint-matlab`.  Replace it with your own installation path.  
 
 The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
 
