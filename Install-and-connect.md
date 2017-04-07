@@ -1,6 +1,6 @@
 # MATLAB 
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
-2. If you do not know how `startup.m` works, please read [Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.  Then add the following lines to your `startup.m`:
+2. If you do not know how `startup.m` works, please read the [relevant Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.  Then add the following lines to your `startup.m`:
 ```matlab
 run '/datajoint-path/datajoint-matlab/setupDJ.m'
 setenv DJ_USER alice
