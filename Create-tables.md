@@ -86,7 +86,9 @@ class Person(dj.Manual):
 The class will become usable after you edit the `definition` property as described in [[Data definition]].
 
 ## Valid class names
-Note that in both MATLAB and Python, the class names must follow the CamelCase compound word notation: start with a capital letter and contain only alphanumerical characters (no underscores).  
+Note that in both MATLAB and Python, the class names must follow the CamelCase compound word notation: 
+* start with a capital letter and 
+* contain only alphanumerical characters (no underscores).  
 
 Examples: 
  
@@ -94,4 +96,4 @@ Examples:
 `TwoPhotonScan`, `Scan2P`, `Ephys`, `MembraneVoltage` 
 
 ### Invalid class names
-`Two_photon_Scan` or `twoPhotonScan` `2PhotonScan`, `membraneVoltage`, `membrane_voltage`
+`Two_photon_Scan` or `twoPhotonScan` `2PhotonScan`, `membranePotential`, `membrane_potential`
