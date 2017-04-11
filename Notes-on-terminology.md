@@ -22,7 +22,7 @@ A **database** is collection of tables on the database server.  DataJoint users 
 * a database on the database server containing tables with data *and* 
 * a collection of classes (in MATLAB or Python) associated with the database, one class for each table.
 
-In MATLAB, the collection of classes is organized as a *package*, *ie* a file folder starting with a `+`.
+In MATLAB, the collection of classes is organized as a *package*, *i.e.* a file folder starting with a `+`.
 
 In Python, the collection of classes is any set of classes decorated with the appropriate `schema` object. 
 Very commonly classes for tables in one database are organized as a distinct Python module.  Thus, typical DataJoint projects have one module per database.  However, this organization is up to the user's discretion. 
