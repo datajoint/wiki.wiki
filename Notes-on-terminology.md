@@ -9,7 +9,7 @@ To help, here is a translation table:
 | Database Programming | Formal Relational Model |  
 |:--|:--|
 | *database* | *schema* | 
-| *table* | *relation* or *relvar* |
+| *table* | *relation*, *base relation*, *relvar* |
 | *query statement* | *derived relation*, *relational expression* |
 | *column* or *field* | *attribute* |
 | *row* | *tuple* |
