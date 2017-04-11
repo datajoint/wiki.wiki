@@ -1,12 +1,12 @@
 # Relational Data Model 
 As already mentioned in [[Create a schema]], all data in DataJoint are represented in the form of tables residing in databases on the database server.  On the client side, in Python and MATLAB, each table has its own DataJoint class, which defines the table and manipulates its data.
 
-# Data Tiers
+## Data Tiers
 The table class must inherit from one of the following superclasses: `dj.Lookup`, `dj.Manual`, `dj.Imported`, `dj.Computed`, or `dj.Part` to indicate its data tier.  See [[Data tiers]] and [[Part tables]].
 
 # Defining a table 
 
-## Defining a table in MATLAB
+## MATLAB
 DataJoint for MATLAB provides the interactive script `dj.new` for creating a new table.  It will prompt to enter the new table's class name in the form `package.ClassName`.  This will create the file `+package/ClassName.m`.
 
 For example, define the table `experiment.Person`
@@ -36,9 +36,9 @@ end
 ```
 `dj.new` adds a little bit of convenience while some users may create the classes from scratch manually.
 
-The important part is that the class inherits from the DataJoint class corresponding to the correct table tier: `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`. 
+The important part is that the class inherits from the DataJoint class corresponding to the correct [table tier](Table tiers): `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`. 
 
-The most important part of the table definition is the comment preceding the `classdef`.  DataJoint will parse this comment to define the table heading.
+The most important part of the table definition is the comment preceding the `classdef`.  DataJoint will parse this comment to define the table.
 
 The class will become usable after you edit this comment as described in [[Data definition]].
 
