@@ -9,7 +9,7 @@
   * [[Data tiers]]
   * [[What are metadata?]]
   * [[Internal table naming convention]]
-* [[Data definition]]
+* [[Table definition]]
   * [[Data types]]
   * [[Primary key]]
   * [[Foreign keys]]
