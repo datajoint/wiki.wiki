@@ -6,7 +6,7 @@
 * [[Create a schema]]
 * [[Create tables]]
   * [[Data tiers]]
-  * [[What is metadata?]]
+  * [[What are metadata?]]
 * [[Data definition]]
 * [[Data types]]
 * [[Insert]]
