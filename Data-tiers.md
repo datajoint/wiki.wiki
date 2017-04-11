@@ -1,7 +1,7 @@
 DataJoint assigns all tables to one of the following data tiers that differentiate how the data originate.
 
 | Tier | Superclass | Internal prefix | Description |
-|:-:|:--|
+|:-:|:-:|:--|:--|
 |**Lookup** | `dj.Lookup` | `#` | General facts and settings of the data pipeline; not specific to any experiment or dataset. |
 |**Manual** | `dj.Manual` | | Data entered manually or by third-party software. | 
 |**Imported** | `dj.Imported` | `_` | Data computed automatically by DataJoint classes based, in part, on external resources such as raw data storage. |
