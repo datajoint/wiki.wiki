@@ -14,7 +14,7 @@ To help, here is a translation table:
 | *row* | *tuple* |
 
 # Data Tiers
-DataJoint categorizes each table into [[Data tiers]].
+The table class must inherit from one of the following superclasses: `dj.Lookup`, `dj.Manual`, 'dj.Imported`, `dj.Computed`, or `dj.Part` to indicate its data tier.  See [[Data tiers]] and [[Part tables]].
 
 # Defining a table 
 
