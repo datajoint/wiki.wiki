@@ -61,7 +61,7 @@ The returned object `schema` will then serve as a decorator for DataJoint classe
 
 It is a common practice to have a separate Python module for each schema.  Therefore, each such module has only one `dj.schema` object defined and is usually named `schema`.
 
-# Databases vs schemas vs packages vs module
+## Terminology: *Database* vs *schema* vs *package* vs *module*
 
 A **database** is collection of tables on the database server.  DataJoint users do not interact with it directly.
 
