@@ -2,7 +2,7 @@
 As already mentioned in [[Create a schema]], all data in DataJoint are represented in the form of tables residing in databases on the database server.  On the client side, in Python and MATLAB, each table has its own DataJoint class, which defines the table and manipulates its data.
 
 # Data Tiers
-The table class must inherit from one of the following superclasses: `dj.Lookup`, `dj.Manual`, 'dj.Imported`, `dj.Computed`, or `dj.Part` to indicate its data tier.  See [[Data tiers]] and [[Part tables]].
+The table class must inherit from one of the following superclasses: `dj.Lookup`, `dj.Manual`, `dj.Imported`, `dj.Computed`, or `dj.Part` to indicate its data tier.  See [[Data tiers]] and [[Part tables]].
 
 # Defining a table 
 
