@@ -28,7 +28,7 @@ In Python, the collection of classes is any set of classes decorated with the ap
 Very commonly classes for tables in one database are organized as a distinct Python module.  Thus, typical DataJoint projects have one module per database.  However, this organization is up to the user's discretion. 
 
 ## *Base relations*
-*Base relations* are tables in the databases and we often refer to them as simply *tables*.   Relations in general can include *derived relations*, which are produced through Relational [[Operators]].
+*Base relations* are tables in the database and we often refer to them as simply *tables*.   Relations in general can include *derived relations*, which are produced through Relational [[Operators]].
 
 ## *Relvars* and *relation values*
 In our early documentation we referred to the relation objects as *relvars* (https://en.wikipedia.org/wiki/Relvar).  This term  emphasizes the fact that relational variables and expressions do not contain actual data but are rather symbolic representations of data to be retrieved from the database.  The specific value of a relvar would then be referred to as the *relation value*. The value of a relvar can change with changes in the state of the database.  
