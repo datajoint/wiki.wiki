@@ -7,6 +7,7 @@
 * [[Create tables]]
   * [[Data tiers]]
   * [[What are metadata?]]
+  * [[Internal table naming convention]]
 * [[Data definition]]
 * [[Data types]]
 * [[Insert]]
