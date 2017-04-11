@@ -1,3 +1,0 @@
-The common usage of the term *metadata* varies between neuroscience and broader data science.  In data science, *metadata* is information about the data: sizes, timestamps, data types, indexes, keywords.  Many neuroscientists use the term to refer to conditions and annotations of experiments that are used to search and classify the data and an integral part of the data themselves.
-
-In DataJoint, all data other blobs can be used in searches and categorizations of data.  These fields may originate from manual annotations, preprocessing, or analysis.  We therefore avoid the term *metadata* since it is not distinguished from simply *data*.  Instead, we differentiate data by *tiers* as described in [[Data tiers]].
