@@ -23,3 +23,8 @@ In MATLAB, the collection of classes is organized as a package, i.e. a file fold
 
 In Python, the collection of classes is any set of classes decorated with the appropriate `schema` object, but almost always these are organized as a module.
 
+**Relations vs Base relations**
+*Base relations* are tables in the database we often refer to them as simply *tables*.   Relations in general can include derived relations produced through [[Relational operators]].
+
+**Relvars**
+We have occasionally used the term *relvar* (https://en.wikipedia.org/wiki/Relvar).  This term has been to emphasize the fact that relational variables and expressions do not contain actual data but are rather symbolic representations of data to be retrieved from the database.  The specific value of a relvar would then be referred to as the *relation value*. The value of a relvar can change with changes in the state of the database.  We have since become less pedantic and more often use the terms *relation* or *table* instead. 
