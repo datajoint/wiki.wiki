@@ -31,7 +31,7 @@ Very commonly classes for tables in one database are organized as a distinct Pyt
 *Base relations* are tables in the databases and we often refer to them as simply *tables*.   Relations in general can include *derived relations*, which are produced through Relational [[Operators]].
 
 ## *Relvars* and *relation values*
-In our early documentation we have occasionally used the term *relvar* (https://en.wikipedia.org/wiki/Relvar).  This term  emphasizes the fact that relational variables and expressions do not contain actual data but are rather symbolic representations of data to be retrieved from the database.  The specific value of a relvar would then be referred to as the *relation value*. The value of a relvar can change with changes in the state of the database.  
+In our early documentation we referred to the relation objects as *relvars* (https://en.wikipedia.org/wiki/Relvar).  This term  emphasizes the fact that relational variables and expressions do not contain actual data but are rather symbolic representations of data to be retrieved from the database.  The specific value of a relvar would then be referred to as the *relation value*. The value of a relvar can change with changes in the state of the database.  
 
 In the more recent documentation, we have grown less pedantic and more often use the terms *relation* or *table* instead. 
 
