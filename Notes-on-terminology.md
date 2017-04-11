@@ -10,7 +10,7 @@ To help, here is a translation table:
 |:--|:--|
 | *database* | *schema* | 
 | *table* | *relation* or *relvar* |
-| | *derived relation* |
+| *query statement* | *derived relation*, *relational expression* |
 | *column* or *field* | *attribute* |
 | *row* | *tuple* |
 
