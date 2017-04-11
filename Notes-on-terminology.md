@@ -11,7 +11,7 @@ To help, here is a translation table:
 | *column* or *field* | *attribute* |
 | *row* | *tuple* |
 
-## DataJoint: *Database* vs *schema* vs *package* vs *module*
+## DataJoint: "database" vs "schema" vs "package" vs "module"
 
 A **database** is collection of tables on the database server.  DataJoint users do not interact with it directly.
 
