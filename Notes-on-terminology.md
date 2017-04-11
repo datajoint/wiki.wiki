@@ -1,3 +1,5 @@
+## Relational terminology 
+
 The relational data model was inspired by the concepts of *relations* in Set Theory.  Later, a formal relational data model was formulated with its terminology.  Practical programming languages, however, did not follow the relational data model closely and used another set of terms to represent related concepts.  For example, what is known as a *relation* in the formal relational model is called a *table* in SQL.  DataJoint closely adheres to the relational data model and enhances it and the formal relational terminology is appropriate.  Hence, at different points we may refer to the same things using different terms.  Sometimes we may say "a row in the table" and on other occasions "a tuple in the relation" -- both meaning the same thing. Please forgive us.  Various historical reasons have contributed to this mixture of terminologies and we will probably continue using them interchangeably. 
 
 To help, here is a translation table:
@@ -8,4 +10,16 @@ To help, here is a translation table:
 | *table* | *relation*, *relvar* |
 | *column* or *field* | *attribute* |
 | *row* | *tuple* |
+
+## DataJoint: *Database* vs *schema* vs *package* vs *module*
+
+A **database** is collection of tables on the database server.  DataJoint users do not interact with it directly.
+
+**A DataJoint schema** is 
+* a database on the database server containing tables with data *and* 
+* a collection of classes (in MATLAB or Python) associated with the database, one class for each table.
+
+In MATLAB, the collection of classes is organized as a package, i.e. a file folder starting with a `+`.
+
+In Python, the collection of classes is any set of classes decorated with the appropriate `schema` object, but almost always these are organized as a module.
 
