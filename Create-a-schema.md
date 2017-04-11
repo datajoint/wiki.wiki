@@ -1,6 +1,8 @@
 # Relational Data Model
-DataJoint organizes data using the *Relational Data Model*.  This means that all data are stored in collections of simple tables or, in mathematical lingo, *relations*.  
+DataJoint organizes data using the *Relational Data Model*.  This means that all data are stored in collections of simple tables or, in mathematical lingo, *relations*. 
 
+See also [[Notes on Terminology]]
+ 
 # Classes represent tables
 To make it easy to work with tables in MATLAB and Python, DataJoint programs create a separate class for each table.  Computer programmers refer to this concept as [*object-relational mapping*](https://en.wikipedia.org/wiki/Object-relational_mapping).  For example, the class `experiment.Subject` in MATLAB or Python may correspond to the table called `experiment.subject` on the database server.
 Users never need to see the database directly and interact with data in the database by creating and interacting with DataJoint classes.   
@@ -60,18 +62,6 @@ This statement creates the database `alice_experiment` on the server.  The secon
 The returned object `schema` will then serve as a decorator for DataJoint classes, as described in [[Create tables]].
 
 It is a common practice to have a separate Python module for each schema.  Therefore, each such module has only one `dj.schema` object defined and is usually named `schema`.
-
-## Terminology: *Database* vs *schema* vs *package* vs *module*
-
-A **database** is collection of tables on the database server.  DataJoint users do not interact with it directly.
-
-**A DataJoint schema** is 
-* a database on the database server containing tables with data *and* 
-* a collection of classes (in MATLAB or Python) associated with the database, one class for each table.
-
-In MATLAB, the collection of classes is organized as a package, i.e. a file folder starting with a `+`.
-
-In Python, the collection of classes is any set of classes decorated with the appropriate `schema` object, but almost always these are organized as a module.
 
 # Working with existing data
 What if the database already exists?  For example, what if we created the schema in Python but want to access the data from MATLAB or vice versa?  No problem.  Follow the same process for creating the schema and specify the existing database name.  We will show how to work with existing tables later.
