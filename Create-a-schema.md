@@ -10,7 +10,7 @@ Users never need to see the database directly and interact with data in the data
 # Schemas
 On the database server, related tables are grouped into a named collection called *database* or *schema*.  This allows organizing the data and controlling access by users.  Therefore, we need a way of associating DataJoint classes with their schema.  This way we may address tables as `schema.TableClassName`.  Before we create any tables, we must create a schema.
 
-## Creating a schema in MATLAB
+# Creating a schema in MATLAB
 There are two equivalent ways to create a schema in MATLAB: manual and automated using the `dj.createSchema` script.  While `dj.createSchema` simplifies the process, the manual approach yields a better understand of what actually takes place.  Therefore, we list both approaches:
 
 ## Create a DataJoint schema in MATLAB manually
