@@ -51,7 +51,7 @@ Alternatively, you can execute
 ```
 This automated script will walk you through the steps 1--3 above and will create the database, the package folder, and the `getSchema` function in that folder.
 
-## Creating a schema in Python
+# Creating a schema in Python
 To create a new schema in Python, use the `dj.schema` function:
 ```python
 import datajoint as dj
