@@ -14,3 +14,18 @@ A primary key comprising real-world attributes is a [natural primary key](http:/
 
 Your lab must maintain a system for uniquely identifying important entities.  For example, experiment subjects and experiment protocols must have unique IDs.  Use these as the primary keys in the corresponding tables in your DataJoint databases.
 
+(Editing..)
+## Can I use auto-increment?
+
+DataJoint passes auto_increment behavior to the underlying MySQL and therefore it has the same limitations:  it can only be used for tables with a single attribute in the primary key.
+
+[4:51] 
+For other tables, you can implement your own scheme, which I can describe here.
+
+[4:55] 
+In general, we consider auto_increment un-datajoint-like (if that’s a word) because it goes against the *entity integrity* principle.  Entities in the real world must already be uniquely identified by some attributes.  If they don’t already have identifying attributes, such an attribute must be invented, assigned and enforced in the real world, and used as the primary key for the corresponding table.  
+
+Then the database can maintain entity integrity, e.g. inserting the same entity twice will result in an error.  Auto_increment breaks that contract.   However, there are exceptions when the act of performing the `insert` is the real-world entity itself.  This can be used for things like event logging, etc. (edited)
+
+[4:58] 
+If you still believe that auto_increment is the desired behavior, you can implement it for tables with compose primary keys.  For example, let’s say that you want to auto-increment `scan_idx` in a table called `Scan` whose primary key is `(animal_id, session, scan_idx)`.  Then you can do the following. (edited)
