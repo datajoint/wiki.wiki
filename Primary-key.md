@@ -29,3 +29,7 @@ Then the database can maintain entity integrity, e.g. inserting the same entity 
 
 [4:58] 
 If you still believe that auto_increment is the desired behavior, you can implement it for tables with compose primary keys.  For example, let’s say that you want to auto-increment `scan_idx` in a table called `Scan` whose primary key is `(animal_id, session, scan_idx)`.  Then you can do the following. (edited)
+
+```python
+nextScan = dj.U().aggr(Scan() & key, next='max(scan_idx)+1').fetch1['next']
+```
