@@ -50,7 +50,8 @@ This problem is effectively solved through the use of a hash of all the identify
 ### `auto_increment`
 Some entities are created by the very action of being entered into the database.  The action of entering them into the database gives them their identity.  It is impossible to duplicate them since entering the same thing twice still means creating two distinct entities. 
 
-In such cases, the use of an auto-incremented primary key is warranted.  These are declared by adding the word `auto_increment` after the data type in the declaration.
+In such cases, the use of an auto-incremented primary key is warranted.  These are declared by adding the word `auto_increment` after the data type in the declaration.   The datatype must be an integer.  Then the database will assign incrementing numbers at each insert.
+
 
 The example definition below defines an auto_incremented primary key
 ```
