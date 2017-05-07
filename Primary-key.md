@@ -9,6 +9,20 @@ DataJoint takes the concept of primary keys somewhat more seriously than other m
 
 In all representations of relations in DataJoint, the primary key attributes always come first and are highlighted somehow (e.g. in a **bold** font or marked with an asterisk *)
 
+## Defining a primary key
+In table declarations, the primary key attributes always come first and are separated from the rest with a line containing at least three dashes.  For example, the following is the definition of a table containing users of the database
+
+```
+# database users
+username : varchar(20)   # unique user name
+---
+first_name : varchar(30)  
+last_name  : varchar(30) 
+role : enum('admin', 'contributor', 'viewer')
+```
+
+## Cascaded primary keys
+
 ## Entity integrity
 The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of unique and discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion such as duplication of entities or any ambiguity of identification of entities.  
 
