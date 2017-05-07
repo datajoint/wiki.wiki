@@ -52,4 +52,29 @@ start_date :  date   # date when joined the lab
 
 This will define the table with columns `username`, `full_name`, and `start_date`, in which `username` is the [[Primary key]].
 
-## When are tables 
+## When are tables created?
+Users do not need to do anything special to have the table created in the database.  If it is not already defined, it will get automatically created as soon as it is necessary.  
+
+In Python, the table is created at the time of the class definition.  In fact, it is one of the jobs performed by the decorator `@schema` of the class.
+
+In MATLAB, the table is created up the first attempt to use the class for manipulating its data (e.g. inserting tuples or fetching tuples).
+
+## Changing the definition of an existing table
+Once the table is created in the database, the definition string has no effect.  To change the table definition, one must [drop the table](Drop) first.  This means all the data will be lost and the new definition will applied to create the new empty table. 
+
+Therefore, in the initial phases of designing a DataJoint pipeline, it is common to experiment with various variations of the design before populating it with substantial amounts of data.
+
+It is possible to modify a table without dropping it.  This topic is covered separately in [[Modifying Designs]].
+
+## Reverse-engineering the table definition
+DataJoint objects provide the `describe` method to see the table definition to define the table that is actually in the database.  This definition may differ from the one in the definition string if the definition string has been edited or if the definition has been changed by someone else. 
+
+### Examples
+MATLAB
+```matlab
+s = describe(lab.User)
+```
+Python
+```python
+s = lab.User().describe()
+```
