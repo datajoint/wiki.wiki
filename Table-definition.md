@@ -34,6 +34,15 @@ class User(dj.Manual):
 
 Both define the class `User` that creates the table in the database and provides all its data manipulation functionality. 
 
+## Attribute names
+Attribute names must be in lowercase and must start with a letter.  They can only contain alphanumerical characters and underscores.  The attribute name cannot exceed 64 characters.
+
+### Valid attribute names
+`first_name`, `two_photon_scan`
+
+### Invalid attribute names
+`firstName`, '2photon_scan`, 'first name`, `two-photon_scan`, `TwoPhotonScan`
+
 ## Table definition format
 The table definition consist of lines.  Each line can be one of the following:
 * The optional first line starting with a `#` provides a description of the table's purpose. It may also be thought of as the table's long title.
