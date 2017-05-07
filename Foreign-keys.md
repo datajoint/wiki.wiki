@@ -48,16 +48,19 @@ experimenter        : varchar(20)        # person who performed this experiment
 ```
 This heading reflect the actual columns in the table.  The foreign keys have been replaced by the primary key attributes of the referenced tables, including their data type and comment.
 
-## What foreign keys actually do.
+## How foreign keys work
 The foreign key `-> A` in the definition of table `B` has several effects:
 1. The primary key attributes of `A` are made part of `B`'s definition.
 2. A foreign key constraint is created in `B` with reference to `A`.
 3. If one does not already exist, an index is created to speed up searches in `B` for matches to `A`.  (The reverse search is already fast because it uses the primary key of `A`.)
 
+A foreign key constraint means that a tuple in `B` cannot exist without a matching tuple in `A`.  *Matching* means attributes in `B` that correspond to the primary key of `A` must have the same values.  An attempt to insert a tuple into `B` that does not have a matching counterpart in `A` will fail.  Conversely, deleting a tuple from `A` that has matching tuples in `B` will result in the deletion of these matching tuples and so forth, recursively, downstream in the pipeline. 
 
+When `B` references `A` with a foreign key, we often say that `B` *depends* on `A`. 
 
 ## Referential integrity
-
+Foreign keys enforce the desired property of databases known as *referential integrity*.  Referential integrity ensures that all entities never appear without other entities on which they depend.  An entity in relation `B` depends on an entity in relation `A` when they belong to them or are computed from them. 
+ 
 ## Join compatibility 
 
 ## Renamed foreign keys
