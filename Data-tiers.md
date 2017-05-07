@@ -32,8 +32,6 @@ The table for the class `SpatialFilter` subclassing `dj.Lookup` will be named `#
 
 [[Part tables]] are treated differently.  They are prefixed by the name of their master table, separated by two underscores.
 
-For example:
-
-The table for the class `Channel(dj.Part)` with the master `Ephys(dj.Imported)` will be named `_ephys__channel`.
+For example, the table for the class `Channel(dj.Part)` with the master `Ephys(dj.Imported)` will be named `_ephys__channel`.
 
 DataJoint users do not need to know these conventions. However, database administrators may set backup policies and use access based on data tiers using these patters.
