@@ -42,7 +42,7 @@ A primary key comprising real-world attributes is a [natural primary key](http:/
 Your lab must maintain a system for uniquely identifying important entities.  For example, experiment subjects and experiment protocols must have unique IDs.  Use these as the primary keys in the corresponding tables in your DataJoint databases.
 
 ## Surrogate primary keys
-There are cases when a special attribute may be added to play the role of the primary key that is not part of the real world.  These primary keys are called *surrogate*.  Below are some cases when surrogate keys are appropriately used.
+There are cases when a special attribute may be added to play the role of the primary key that is never used outside the database.  These primary keys are called *surrogate*.  Below are some cases when surrogate keys are appropriately used.
 
 ### Using hashes as primary keys
 Some relations include too many attributes in their primary keys.  For example, the stimulus condition in a psychophysics experiment may have a dozen parameters such that a change in any one of them makes a different valid stimulus condition: all the attributes would need to be included in the primary key.  However, long primary keys make it difficult to reference individual tuples. To be most useful, primary keys need to be relatively short.
