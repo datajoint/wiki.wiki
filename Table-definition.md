@@ -38,10 +38,10 @@ Both define the class `User` that creates the table in the database and provides
 Attribute names must be in lowercase and must start with a letter.  They can only contain alphanumerical characters and underscores.  The attribute name cannot exceed 64 characters.
 
 ### Valid attribute names
-`first_name`, `two_photon_scan`
+`first_name`, `two_photon_scan`, `scan_2p`, `two_photon_scan_`
 
 ### Invalid attribute names
-`firstName`, '2photon_scan`, 'first name`, `two-photon_scan`, `TwoPhotonScan`
+`firstName`, `first name`, `2photon_scan`, `two-photon_scan`, `TwoPhotonScan`
 
 ## Table definition format
 The table definition consist of lines.  Each line can be one of the following:
