@@ -2,6 +2,35 @@ As described in [[Create tables]], both MATLAB and Python use the same data defi
 
 Tables have rows and columns.  Each column has a name and a datatype.  Rows don't have names or numbers and can only be identified by their contents.
 
+For example, the following code in MATLAB and Python defines the same table, `User` that contains users of the database:
+
+MATLAB:
+```matlab
+%{
+# database users
+username : varchar(20)   # unique user name
+---
+first_name : varchar(30)  
+last_name  : varchar(30) 
+role : enum('admin', 'contributor', 'viewer')
+%}
+classdef User < dj.Manual
+end
+```
+
+Python:
+```python
+@schema
+class User(dj.Manual):
+    definition = """
+    # database users
+    username : varchar(20)   # unique user name
+    ---
+    first_name : varchar(30)  
+    last_name  : varchar(30) 
+    role : enum('admin', 'contributor', 'viewer')
+```
+
 ## Table definition format
 The table definition consist of lines.  Each line can be one of the following:
 * The optional first line starting with a `#` provides a description of the table's purpose. It may also be thought of as the table's long title.
