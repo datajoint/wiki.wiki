@@ -64,7 +64,7 @@ Once the table is created in the database, the definition string has no effect. 
 
 Therefore, in the initial phases of designing a DataJoint pipeline, it is common to experiment with various variations of the design before populating it with substantial amounts of data.
 
-It is possible to modify a table without dropping it.  This topic is covered separately in [[Modifying Designs]].
+It is possible to modify a table without dropping it.  This topic is covered separately in [[Modifying designs]].
 
 ## Reverse-engineering the table definition
 DataJoint objects provide the `describe` method to see the table definition to define the table that is actually in the database.  This definition may differ from the one in the definition string if the definition string has been edited or if the definition has been changed by someone else. 
