@@ -82,3 +82,4 @@ Furthermore, DataJoint for MATLAB provides the `syncDef` method to update the `c
 ```matlab
 syncDef(lab.User)    % updates the table definition in file +lab/User.m
 ```
+Python does not provide such a method because classes in Python are not always linked to an editable file.
