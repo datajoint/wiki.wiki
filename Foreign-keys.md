@@ -6,7 +6,7 @@ Even if you already know about foreign keys in SQL, please still read this secti
 The DataJoint pipeline can be visualized as a graph with nodes and edges.  The diagram of such a graph is called the *entity relationship diagram* or [[ERD]].  The nodes of the graph are tables and the edges connecting them are *foreign keys*.  The edges are directed and the overall graph is a *directed acyclic graph*, a graph with no loops. 
 
 For example, the ERD below is the pipeline for multipatching experiments
-![https://github.com/dimitri-yatsenko/andrew-multipatch/blob/master/erd.png]
+[[https://github.com/dimitri-yatsenko/andrew-multipatch/blob/master/erd.png]]
 
 The graph defines the direction of the workflow. The tables at the top of the flow need to be populated first, followed by table on step below and so forth until the last table is populated at the bottom of the pipeline.  The top of the pipeline tends to be dominated by lookup tables (gray stars) and manual tables (green squares).  The middle has many imported tables (blue triangles) and the bottom has computed tables (red squares).
 
