@@ -10,7 +10,7 @@ DataJoint takes the concept of primary keys somewhat more seriously than other m
 In all representations of relations in DataJoint, the primary key attributes always come first and are highlighted somehow (e.g. in a **bold** font or marked with an asterisk *)
 
 ## Defining a primary key
-In table declarations, the primary key attributes always come first and are separated from the rest with a line containing at least three dashes.  For example, the following is the definition of a table containing users of the database
+In table declarations, the primary key attributes always come first and are separated from the rest with a line containing at least three dashes.  For example, the following is the definition of a table containing database users where `username` is the primary key.
 
 ```
 # database users
