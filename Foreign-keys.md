@@ -15,11 +15,10 @@ slice_id        : smallint       # slice number within subject
 ---
 -> mp.BrainRegion
 -> mp.Plane
-slice_date                  : date                          # date of the slicing (not patching)
-thickness                   : smallint unsigned             # slice thickness in microns
-experimenter                : varchar(20)                   # person who performed this experiment 
+slice_date        : date                 # date of the slicing (not patching)
+thickness         : smallint unsigned    # slice thickness in microns
+experimenter      : varchar(20)          # person who performed this experiment 
 ```
-
 You can examine the resulting table heading in MATLAB as 
 ```matlab
 show(mp.BrainSlice)
@@ -33,15 +32,15 @@ For `mp.Slice` it may look something like
 subject_id      : char(8)        # experiment subject id
 slice_id        : smallint       # slice number within subject
 ---
-brain_region                : varchar(12)    # abbreviated name for brain region
-plane                       : varchar(12)    # plane of section
-slice_date                  : date                          # date of the slicing (not patching)
-thickness                   : smallint unsigned             # slice thickness in microns
-experimenter                : varchar(20)                   # person who performed this experiment 
+brain_region        : varchar(12)    # abbreviated name for brain region
+plane               : varchar(12)    # plane of section
+slice_date          : date                          # date of the slicing (not patching)
+thickness           : smallint unsigned             # slice thickness in microns
+experimenter        : varchar(20)                   # person who performed this experiment 
 ```
 This heading reflect the actual columns in the table.  The foreign keys have been replaced by the primary key attributes of the referenced tables, including their data type and comment.
 
-## What does it do
+## The effect of foreign keys
 The foreign key `-> A` in the definition of table `B` has several effects:
 1. The primary key attributes of `A` are made part of `B`'s definition.
 2. A foreign key constraint is created in `B` with reference to `A`.
