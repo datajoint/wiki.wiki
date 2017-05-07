@@ -44,7 +44,7 @@ This heading reflect the actual columns in the table.  The foreign keys have bee
 The foreign key `-> A` in the definition of table `B` has several effects:
 1. The primary key attributes of `A` are made part of `B`'s definition.
 2. A foreign key constraint is created in `B` with reference to `A`.
-3. An index is on `B` to speed up searches for matches to `A`.
+3. If one does not already exist, an index is created to speed up searches in `B` for matches to `A`.  (The reverse search is already fast because it uses the primary key of `A`.)
 
 
 ## Referential integrity
