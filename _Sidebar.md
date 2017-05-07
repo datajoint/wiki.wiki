@@ -7,7 +7,6 @@
 * [[Create tables]]
   * [[Notes on terminology]]
   * [[Data tiers]]
-  * [[Internal table naming convention]]
 * [[Table definition]]
   * [[Data types]]
   * [[Primary key]]
