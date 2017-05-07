@@ -11,7 +11,7 @@ For example, the ERD below is the pipeline for multipatching experiments
 The graph defines the direction of the workflow. The tables at the top of the flow need to be populated first, followed by table on step below and so forth until the last table is populated at the bottom of the pipeline.  The top of the pipeline tends to be dominated by lookup tables (gray stars) and manual tables (green squares).  The middle has many imported tables (blue triangles) and the bottom has computed tables (red stars).
 
 ## Defining a foreign key
-Foreign keys are defined as arrows `->` in the [[table definition]] string, pointing to another table.  Foreign keys are depicted as edges in the graph of the [[ERD]].
+Foreign keys are defined as arrows `->` in the [[table definition]], pointing to another table.  Foreign keys are depicted as edges in the graph of the [[ERD]]. What may be a bit counterintuitive that the arrow points to the table upstream in the hierarchy whereas the ERD depicts arrows pointing down. (Perhaps we could allow the left-pointing arrow `<-` in future of revisions of DataJoint for better consistency.
 
 A foreign key may be defined as part of the [[primary key]] or not. 
 
