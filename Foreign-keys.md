@@ -13,7 +13,7 @@ The graph defines the direction of the workflow. The tables at the top of the fl
 ## Defining a foreign key
 Foreign keys are defined as arrows `->` in the [[table definition]], pointing to another table.  Foreign keys are depicted as edges in the graph of the [[ERD]]. What may be a bit counterintuitive that the arrow points to the table upstream in the hierarchy whereas the ERD depicts arrows pointing down. (Perhaps we could allow the left-pointing arrow `<-` in future of revisions of DataJoint for better consistency.  Anyway, the foreign key always points upstream in the pipeline. 
 
-A foreign key may be defined as part of the [[primary key]] or not. 
+A foreign key may be defined as part of the [[primary key]] or not.  In the ERD, foreign keys from the primary key are shown as solid lines. This means that the primary key of the referenced table becomes part of the primary key of the new table. A foreign key outside the primary key is indicated by dashed line in the ERD.
 
 For example, the following definition for the table `mp.Slice` has three foreign keys, including one within the primary key.
 ```
@@ -35,7 +35,7 @@ or in Python as
 ```python
 mp.BrainSlice().heading
 ```
-For `mp.Slice` it may look something like 
+The heading of `mp.Slice` may look something like 
 ```
 subject_id      : char(8)        # experiment subject id
 slice_id        : smallint       # slice number within subject
