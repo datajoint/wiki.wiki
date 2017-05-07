@@ -78,3 +78,7 @@ Python
 ```python
 s = lab.User().describe()
 ```
+Furthermore, DataJoint for MATLAB provides the `syncDef` method to update the `classdef` file for the relation with the actual table definition:
+```matlab
+syncDef(lab.User)    % updates the table definition in file +lab/User.m
+```
