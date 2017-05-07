@@ -29,7 +29,10 @@ class User(dj.Manual):
     first_name : varchar(30)  
     last_name  : varchar(30) 
     role : enum('admin', 'contributor', 'viewer')
+    """
 ```
+
+Both define the class `User` that creates the table in the database and provides all its data manipulation functionality. 
 
 ## Table definition format
 The table definition consist of lines.  Each line can be one of the following:
