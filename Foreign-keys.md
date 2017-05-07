@@ -7,3 +7,16 @@ Foreign keys are defined as arrows `->` in the [[table definition]] string, poin
 
 A foreign key may be defined from the [[primary key]] section of the definition or below the primary key divider. 
 
+For example, the following table definition has three foreign keys:
+```
+# brain slice 
+-> mp.Subject
+slice_id        : smallint       # slice number within subject
+---
+-> mp.BrainRegion
+-> mp.Plane
+slice_date                  : date                          # date of the slicing (not patching)
+thickness                   : smallint unsigned             # in microns
+experimenter                : varchar(20)                   # person who performed this experiment (or most of it)
+```
+
