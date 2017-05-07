@@ -52,7 +52,7 @@ start_date :  date   # date when joined the lab
 
 This will define the table with columns `username`, `full_name`, and `start_date`, in which `username` is the [[Primary key]].
 
-## When are tables created?
+## When do tables get created?
 Users do not need to do anything special to have the table created in the database.  If it is not already defined, it will get automatically created as soon as it is necessary.  
 
 In Python, the table is created at the time of the class definition.  In fact, it is one of the jobs performed by the decorator `@schema` of the class.
