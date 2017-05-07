@@ -7,7 +7,7 @@ Foreign keys are defined as arrows `->` in the [[table definition]] string, poin
 
 A foreign key may be defined from the [[primary key]] section of the definition or below the primary key divider. 
 
-For example, the following table definition has three foreign keys:
+For example, the following table definition has three foreign keys, including one within the primary key.
 ```
 # brain slice 
 -> mp.Subject
