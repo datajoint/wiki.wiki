@@ -1,4 +1,4 @@
-## What's a primary key?
+## Primary keys in DataJoint
 In relations, tuples are neither named nor numbered. Questions of the kind "What is the 10th element of this relation?" are foreign to the relational mindset. Instead, tuples are distinguished and identified by their values.  Furthermore, the entire tuple is not required.  In each relation, a subset of attributes are specifically designated to be the *primary key* -- these attributes alone are sufficient to differentiate any tuple from any other within the relation.
 
 Each table must have exactly one [primary key](http://en.wikipedia.org/wiki/Primary_key): a subset of its attributes that uniquely identify each tuple in the table.  The database uses the primary key to prevent duplicate entries, to relate data across tables, and to accelerate data queries. The choice of the primary key will determine how you identify tuples. Therefore, make the primary key **short**, **expressive**, and **persistent**.
