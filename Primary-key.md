@@ -21,8 +21,6 @@ last_name  : varchar(30)
 role : enum('admin', 'contributor', 'viewer')
 ```
 
-## Cascaded primary keys
-
 ## Entity integrity
 The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of unique and discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion such as duplication of entities or any ambiguity of identification of entities.  
 
