@@ -51,6 +51,3 @@ start_date :  date   # date when joined the lab
 ```
 
 This will define the table with columns `username`, `full_name`, and `start_date`, in which `username` is the [[Primary key]].
-
-# Examples
-TODO:
