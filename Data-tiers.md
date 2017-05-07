@@ -9,7 +9,7 @@ DataJoint assigns all tables to one of the following data tiers that differentia
 
 Table tiers indicate to database administrators how valuable the data are. For example, manual data are most valuable. Computed data can always be deleted and recomputed.  Therefore, database administrators may opt not to back up computed data, for example, or to back up imported data less frequently than manual data.
 
-The internal prefix is used for for table names on the server side.  These are never visible to the user but database admins can use these prefixes to set different backup and access policies.
+The internal prefix is used for for table names on the server side as described below.  These are never visible to the user but database admins can use these prefixes to set different backup and access policies.
 
 Furthermore, the classes for *imported* and *computed* tables have additional capabilities for automated processing as described in [[Automatic computation]].
 
