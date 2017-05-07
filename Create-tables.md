@@ -40,7 +40,7 @@ The important part is that the class inherits from the DataJoint class correspon
 
 The most important part of the table definition is the comment preceding the `classdef`.  DataJoint will parse this comment to define the table.
 
-The class will become usable after you edit this comment as described in [[Data definition]].
+The class will become usable after you edit this comment as described in [[Table definition]].
 
 ## Defining a table in Python
 To define a DataJoint table in Python:
