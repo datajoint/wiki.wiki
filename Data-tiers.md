@@ -17,8 +17,4 @@ Furthermore, the classes for *imported* and *computed* tables have additional ca
 The tier of a table is specified by the superclass of its class.   
 
 ## Part tables
-[[Part tables]] do not have their tier.  Instead, they share the same tier as their master table. 
-
-## Changing a table's tier
-TODO
-
+[[Part tables]] do not have their own tier.  Instead, they share the same tier as their master table. 
