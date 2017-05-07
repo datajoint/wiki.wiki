@@ -10,7 +10,12 @@ DataJoint takes the concept of primary keys somewhat more seriously than other m
 In all representations of relations in DataJoint, the primary key attributes always come first and are highlighted somehow (e.g. in a **bold** font or marked with an asterisk *)
 
 ## Entity integrity
-The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of unique and discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion such as duplication of entities or any ambiguity of identification of entities.  For this reason, primary key values are not allowed to be missing and all proper relations (whether base or derived) must have a well-defined primary key.
+The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of unique and discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion such as duplication of entities or any ambiguity of identification of entities.  
+
+To enforce entity integrity, DataJoint implements several rules:
+* Every table must have a primary key
+* Primary key attributes cannot have default values (with the exception of `auto_increment` and `CURRENT_TIMESTAMP`; see below).
+* Operators on relations are defined with respect to the primary key and preserve a primary key in their results.
 
 ## Datatypes in primary keys
 All integer types, dates, timestamps, and short character strings make good primary key attributes. Character strings are somewhat less suitable because they can be long and because they may have invisible trailing spaces. Floating-point numbers should be avoided because rounding errors may lead to misidentification of tuples. Enums are okay as long as they do not need to be modified later when [[Foreign keys]] are already created referencing the table. Finally, DataJoint does not support blob types in primary keys.
