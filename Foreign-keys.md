@@ -48,7 +48,7 @@ slice_date          : date               # date of the slicing (not patching)
 thickness           : smallint unsigned  # slice thickness in microns
 experimenter        : varchar(20)        # person who performed this experiment 
 ```
-This heading reflect the actual columns in the table.  The foreign keys have been replaced by the primary key attributes of the referenced tables, including their data type and comment.
+This displayed heading reflects the actual columns in the table.  The foreign keys have been replaced by the primary key attributes of the referenced tables, including their data type and comment.
 
 ## How foreign keys work
 The foreign key `-> A` in the definition of table `B` has several effects:
