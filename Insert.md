@@ -33,4 +33,11 @@ or it may take the form of a sequence of values in the same order as the attribu
 ```python
 lab.Person().insert1(['alice', 'Alice', 'Cooper'])
 ```
-The inserted tuple may also take the form of a [`numpy.record`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.record.html#numpy.record) (not shown here).
+The inserted tuple may also take the form of a [`numpy.record`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.record.html#numpy.record) (not shown).
+
+The `insert` method accepts a sequence or a generator of multiple tuples and is used to insert multiple tuples at once.
+
+## Insert one-by-one *vs* all at once
+Inserting a set of tuples as single `insert` call differs in two ways from inserting the same set of tuples one-by-one in a for loop in two ways:
+1. Network overhead is reduced. Network overhead can be tens of milliseconds per query.  Inserting 100 tuples in a single `insert` call may save a few seconds over inserting them individually.
+2. The insert is performed as an all-or-nothing transaction.  Even if one insert fails because it violates any constraint, then none of the tuples in the set are inserted.
