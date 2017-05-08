@@ -42,4 +42,4 @@ Inserting a set of tuples as single `insert` call differs in two ways from inser
 1. Network overhead is reduced. Network overhead can be tens of milliseconds per query.  Inserting 1000 tuples in a single `insert` call may save a few seconds over inserting them individually.
 2. The insert is performed as an all-or-nothing transaction.  Even if one insert fails because it violates any constraint, then none of the tuples in the set are inserted.
 
-However, inserting too many tuples in a single query may exhaust buffer sizes or other limitations.  Therefore, in some cases, when inserting very large numbers of tuples, it makes sense to break them up into batches of a few hundred, for example.
+However, inserting too many tuples in a single query may run against buffer size or packet size limits.  Therefore, in some cases, when inserting very large numbers of tuples, it makes sense to break them up into batches of a few hundred, for example.
