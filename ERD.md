@@ -72,7 +72,7 @@ In MATLAB, the schema object for a package can be obtained using its `getSchema`
 
 ```matlab
 % matlab
-draw(dj.ERD(seq.getSchema))   # draw the ERD
+draw(dj.ERD(seq.getSchema))   % draw the ERD
 ```
 
 ## MATLAB shortcuts
