@@ -76,9 +76,9 @@ draw(dj.ERD(seq.getSchema))   # draw the ERD
 ```
 
 ## MATLAB shortcuts
-MATLAB provides a shortcut to produce the ERD of a table neighborhood or a schema using the `erd` command:
+MATLAB provides a shortcut to plot ERD of a table neighborhood or a schema using the `erd` command:
 ```matlab
-erd stimulus   # plot the ERD of the stimulus schema
-erd stimulus.Trial  # plot the neighborhood of the stimulus.Trial table
-erd stimulus experiment preprocess.Sync  # plot the stimulus and experiment schemas and the neighborhood of preprocess.Sync
+erd stimulus   % plot the ERD of the stimulus schema
+erd stimulus.Trial  % plot the neighborhood of the stimulus.Trial table
+erd stimulus experiment preprocess.Sync  % plot the stimulus and experiment schemas and the neighborhood of preprocess.Sync
 ```
