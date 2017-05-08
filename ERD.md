@@ -38,6 +38,7 @@ draw(dj.ERD(seq.Genome)+1)
 # python: plot all the tables directly referencing seq.Genome
 (dj.ERD(seq.Genome)+1).draw()
 ```
+
 ```matlab
 % matlab: plot all the tables directly referenced by seq.Genome
 draw(dj.ERD(seq.Genome)-1)
@@ -66,4 +67,4 @@ import seq    # import the sequence module defining the seq database
 dj.ERD(seq).draw()   # draw the ERD
 ```
 
-In MATLAB, the schema object for a package can be obtained using its `getSchema` function (See )
+In MATLAB, the schema object for a package can be obtained using its `getSchema` function (See [[Create a schema]])
