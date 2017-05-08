@@ -22,10 +22,15 @@ insert(lab.Person, {
 In this case, the values must match the order of the attributes in the table. 
 
 ## Python
-In Python, there is a separate method, `insert1` to insert one tuple and `insert` for inserting any number of tuples. 
+In Python, there is a separate method, `insert1` to insert one tuple at a time.  The tuple may have the form of a python `dict` with key names matching the attribute names in the table:
 ```python
 lab.Person().insert1(
        dict(username='alice', 
             first_name='Alice', 
             last_name='Cooper'))
 ```
+or it may take the form of a sequence of values in the same order as the attributes in the table
+```python
+lab.Person().insert1(['alice', 'Alice', 'Cooper'])
+```
+The inserted tuple may also take the form of a [`numpy.record`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.record.html#numpy.record) (not shown here).
