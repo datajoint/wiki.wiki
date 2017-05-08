@@ -3,6 +3,7 @@ The `draw` method plots the graph.
 
 ## Initializing with a single table
 A `dj.ERD` object can be initialized with a single table.
+
 ```matlab
 % matlab
 draw(dj.ERD(seq.Genome))
@@ -41,12 +42,14 @@ draw(dj.ERD(seq.Genome)+1)
 % matlab: plot all the tables directly referenced by seq.Genome
 draw(dj.ERD(seq.Genome)-1)
 ```
+
 ```python
 # python: plot all the tables directly referenced seq.Genome
 (dj.ERD(seq.Genome)-1).draw()
 ```
+
 ```matlab
-# matlab: plot the local neighborhood of seq.Genome
+% matlab: plot the local neighborhood of seq.Genome
 draw(dj.ERD(seq.Genome)+1-1+1-1)
 ```
 
@@ -55,7 +58,12 @@ draw(dj.ERD(seq.Genome)+1-1+1-1)
 (dj.ERD(seq.Genome)+1-1+1-1).draw()
 ```
 
+## Initializing with an entire schema
+To plot the ERD for an entire schema in Python, an ERD object can be initialized with schema object (which is normally used to decorate table objects) or, alternatively an object that has an attribute of containing a schema object.
+```
+import datajoint as dj
+import seq    # import the sequence module defining the seq database 
+dj.ERD(seq).draw()   # draw the ERD
+```
 
-
-
- 
+In MATLAB, the schema object for a package can be obtained using its `getSchema` function (See )
