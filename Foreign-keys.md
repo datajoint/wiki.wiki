@@ -11,7 +11,9 @@ For example, the ERD below is the pipeline for multipatching experiments
 The graph defines the direction of the workflow. The tables at the top of the flow need to be populated first, followed by table on step below and so forth until the last table is populated at the bottom of the pipeline.  The top of the pipeline tends to be dominated by lookup tables (gray stars) and manual tables (green squares).  The middle has many imported tables (blue triangles) and the bottom has computed tables (red stars).
 
 ## Defining a foreign key
-Foreign keys are defined as arrows `->` in the [[table definition]], pointing to another table.  Foreign keys are depicted as edges in the graph of the [[ERD]]. What may be a bit counterintuitive that the arrow points to the table upstream in the hierarchy whereas the ERD depicts arrows pointing down. (Perhaps we could allow the left-pointing arrow `<-` in future of revisions of DataJoint for better consistency.  Anyway, the foreign key always points upstream in the pipeline. 
+Foreign keys are defined as arrows `->` in the [[table definition]], pointing to another table.  Foreign keys are depicted as edges in the graph of the [[ERD]]. 
+
+> It may be a bit confusing that in the table definitions the arrow points to the table upstream in the pipeline whereas the ERD depicts arrows pointing downstream. Perhaps we could allow the left-pointing arrow `<-` in future of revisions of DataJoint to reduce confusion.  In either case, the foreign key always points to upstream upstream tables. 
 
 A foreign key may be defined as part of the [[primary key]] or not.  In the ERD, foreign keys from the primary key are shown as solid lines. This means that the primary key of the referenced table becomes part of the primary key of the new table. A foreign key outside the primary key is indicated by dashed line in the ERD.
 
@@ -57,6 +59,8 @@ The foreign key `-> A` in the definition of table `B` has several effects:
 A foreign key constraint means that a tuple in `B` cannot exist without a matching tuple in `A`.  *Matching* means attributes in `B` that correspond to the primary key of `A` must have the same values.  An attempt to insert a tuple into `B` that does not have a matching counterpart in `A` will fail.  Conversely, deleting a tuple from `A` that has matching tuples in `B` will result in the deletion of these matching tuples and so forth, recursively, downstream in the pipeline. 
 
 When `B` references `A` with a foreign key, we often say that `B` *depends* on `A`. 
+
+> Note to those already familiar with the theory of relational databases: The usage of the words "depends" and "dependency" here should not be confused with the concept of *functional dependencies* that is used to define normal forms.
 
 ## Referential integrity
 Foreign keys enforce the desired property of databases known as *referential integrity*.  Referential integrity ensures that all entities never appear without other entities on which they depend.  An entity in relation `B` depends on an entity in relation `A` when they belong to them or are computed from them. 
