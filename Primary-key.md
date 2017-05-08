@@ -22,7 +22,7 @@ role : enum('admin', 'contributor', 'viewer')
 ```
 
 ## Entity integrity
-The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion between entities such as duplication of entities or any ambiguity of their identity.  
+The primary key defines and enforces the desired property of databases known as *entity integrity*.  In a proper relational design, each relation represents a collection of discrete real-world entities of some kind. Entity integrity states that the database must prevent any confusion between entities such as duplication or any ambiguity of their identity.  
 
 To enforce entity integrity, DataJoint implements several rules:
 * Every table must have a primary key
