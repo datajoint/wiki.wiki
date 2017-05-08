@@ -58,15 +58,26 @@ The foreign key `-> A` in the definition of table `B` has several effects:
 
 A foreign key constraint means that a tuple in `B` cannot exist without a matching tuple in `A`.  *Matching* means attributes in `B` that correspond to the primary key of `A` must have the same values.  An attempt to insert a tuple into `B` that does not have a matching counterpart in `A` will fail.  Conversely, deleting a tuple from `A` that has matching tuples in `B` will result in the deletion of these matching tuples and so forth, recursively, downstream in the pipeline. 
 
-When `B` references `A` with a foreign key, we often say that `B` *depends* on `A`. 
+When `B` references `A` with a foreign key, we often say that `B` *depends* on `A`.  We will therefore call `B` the dependent table and `A` the referenced table with respect to the foreign key from `B` to `A`.
 
 > Note to those already familiar with the theory of relational databases: The usage of the words "depends" and "dependency" here should not be confused with the concept of *functional dependencies* that is used to define normal forms.
 
 ## Referential integrity
-Foreign keys enforce the desired property of databases known as *referential integrity*.  Referential integrity ensures that all entities never appear without other entities on which they depend.  An entity in relation `B` depends on an entity in relation `A` when they belong to them or are computed from them. 
+Foreign keys enforce the desired property of databases known as *referential integrity*.  Referential integrity enforces the constraint that no entity exists in the database without all the other entities on which it depends. An entity in relation `B` depends on an entity in relation `A` when they belong to them or are computed from them. 
  
-## Join compatibility 
-
 ## Renamed foreign keys
+In most cases, the foreign key includes the primary key attributes of the referenced table in the table definition without renaming them.  In such a case, an entity in the dependent table depends on exactly one entity in the referenced table.  DataJoint provides the following syntax rename the primary key attributes when they are included in the new table.  
+
+The foreign key
+```
+(new_name) ->  Table
+```
+renames the primary key attribute of `Table` into `new_name`.  This works if there is no ambiguity which of the primary key attributes must be renamed.  Such is the case if `Table` has only one attribute in the primary key or it only has one attribute that has not yet been included in the dependent table's definition.
+
+For example, the table `Experiment`, may depend on table `User` but rename the foreign key attribute into `operator` as follows
+```
+(operator) -> User
+```
+
 
 ## Foreign key options
