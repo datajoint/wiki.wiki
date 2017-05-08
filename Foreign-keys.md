@@ -105,6 +105,7 @@ In the ERD, renamed foreign keys are shown as red lines with an additional dot n
 
 ## Foreign key options
 > Foreign key options are currently in development.
+
 Foreign keys allow the additional options `nullable` and `unique`, which can be inserted in square brackets following the arrow.
 
 For example, in the following table definition
