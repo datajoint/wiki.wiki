@@ -38,7 +38,7 @@
 ## Computation
 * [[Automatic computation]]
 * [[Part tables]]
-* [[Custom key sources]]
+* [[Customizing the key source]]
 * [[Distributed computing]]
 
 ## Examples
@@ -49,9 +49,7 @@
 
 ## Principles 
 * [[Relational data model]]
-* [[Entity integrity]]
 * [[Normalization]]
-* [[Use of primary attributes]]
 
 ## Common design patterns
 * [[1:1 relationships]]
@@ -61,13 +59,13 @@
 * [[Versions]]
 * [[Specialization]]
 * [[Graphs]]
-* [[Groupings]]
+* [[Alternative groupings]]
 
 ## Maintenance and utilities
 * [[Web interfaces]]
 * [[Synchronization]]
 * [[Migration]]
-* [[Modifying designs]]
+* [[Altering designs]]
 * [[Logs]]
 * [[Access management]]
 * [[Troubleshooting]]
