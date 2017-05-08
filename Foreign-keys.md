@@ -127,14 +127,14 @@ With the `unique` option, a person may only appear once in the entire table, whi
 ```
 rig_id  : char(4)   # experimental rig
 ---
-(owner) -> [unique] Person
+-> [unique] Person
 ```
 
 Finally with both `unique` and `nullable`, a rig may or may not be owned by anyone and each person may own up to one rig.
 ```
 rig_id  : char(4)   # experimental rig
 ---
-(owner) -> [unique, nullable] Person
+-> [unique, nullable] Person
 ```
 
 Foreign keys made from the primary key cannot be nullable but may be unique.
