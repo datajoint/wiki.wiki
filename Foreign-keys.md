@@ -104,6 +104,7 @@ In this case, the primary key of `Synapse` will be (`animal_id`, `presynaptic_sl
 In the ERD, renamed foreign keys are shown as red lines with an additional dot node in the middle to indicate that a renaming took place.
 
 ## Foreign key options
+> Foreign key options are currently in development.
 Foreign keys allow the additional options `nullable` and `unique`, which can be inserted in square brackets following the arrow.
 
 For example, in the following table definition
@@ -136,7 +137,4 @@ rig_id  : char(4)   # experimental rig
 ```
 
 Foreign keys made from the primary key cannot be nullable but may be unique.
-
-> Foreign key options are currently in development.
-
 
