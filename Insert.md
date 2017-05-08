@@ -37,6 +37,14 @@ The inserted tuple may also take the form of a [`numpy.record`](https://docs.sci
 
 The `insert` method accepts a sequence or a generator of multiple tuples and is used to insert multiple tuples at once.
 
+```python
+lab.Person().insert([
+       ['alice',   'Alice',   'Cooper'],
+       ['bob',     'Bob',     'Dylan'],
+       ['carol',   'Carol',   'Douglas']])
+```
+
+
 ## Inserting tuples one-by-one *vs* all at once
 Inserting a set of tuples as single `insert` call differs in two ways from inserting the same set of tuples one-by-one in a for loop in two ways:
 1. Network overhead is reduced. Network overhead can be tens of milliseconds per query.  Inserting 1000 tuples in a single `insert` call may save a few seconds over inserting them individually.
