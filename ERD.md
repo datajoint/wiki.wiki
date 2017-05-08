@@ -19,13 +19,33 @@ This make for a boring graph since it only has one node and no edges.
 However two graphs can be added, resulting in new graph containing the union of the sets of nodes from the two original graphs. The corresponding foreign keys will be automatically 
 
 ```matlab
-% matlab
+% matlab: plot the ERD with tables Genome and Species from package +seq.
 draw(dj.ERD(seq.Genome) + dj.ERD(seq.Species))
 ```
 ```python
+# python: plot the ERD with tables Genome and Species from module seq.
 (dj.ERD(seq.Genome()) + dj.ERD(seq.Species())).draw()
+```
+
+## Expanding ERDs upstream and downstream 
+Adding a number to an ERD object adds nodes downstream in the pipeline while subtracting a number from ERD object adds nodes upstream in the pipeline.
+```matlab
+% matlab: plot all the tables directly referencing seq.Genome
+draw(dj.ERD(seq.Genome)+1)
+```
+```python
+# python: plot all the tables directly referencing seq.Genome
+(dj.ERD(seq.Genome)+1).draw()
+```
+```matlab
+% matlab: plot all the tables directly referenced by seq.Genome
+draw(dj.ERD(seq.Genome)-1)
+```
+```python
+# python: plot all the tables directly referenced seq.Genome
+(dj.ERD(seq.Genome)-1).draw()
 ```
 
 
 
-## Plotting the 
+ 
