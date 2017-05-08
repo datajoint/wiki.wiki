@@ -45,6 +45,16 @@ draw(dj.ERD(seq.Genome)-1)
 # python: plot all the tables directly referenced seq.Genome
 (dj.ERD(seq.Genome)-1).draw()
 ```
+```matlab
+# matlab: plot the local neighborhood of seq.Genome
+draw(dj.ERD(seq.Genome)+1-1+1-1)
+```
+
+```python
+# python: plot the local neighborhood of seq.Genome
+(dj.ERD(seq.Genome)+1-1+1-1).draw()
+```
+
 
 
 
