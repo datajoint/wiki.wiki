@@ -36,7 +36,7 @@ end
 ```
 `dj.new` adds a little bit of convenience while some users may create the classes from scratch manually.
 
-The important part is that the class inherits from the DataJoint class corresponding to the correct [table tier](Table tiers): `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`. 
+The important part is that the class inherits from the DataJoint class corresponding to the correct [data tier](Data tiers): `dj.Lookup`, `dj.Manual`, `dj.Imported` or `dj.Computed`. 
 
 The most important part of the table definition is the comment preceding the `classdef`.  DataJoint will parse this comment to define the table.
 
