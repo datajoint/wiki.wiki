@@ -45,7 +45,7 @@ lab.Person().insert([
 ```
 
 
-## Inserting tuples one-by-one *vs* all at once
+## Batched inserts 
 Inserting a set of tuples as single `insert` call differs in two ways from inserting the same set of tuples one-by-one in a for loop in two ways:
 1. Network overhead is reduced. Network overhead can be tens of milliseconds per query.  Inserting 1000 tuples in a single `insert` call may save a few seconds over inserting them individually.
 2. The insert is performed as an all-or-nothing transaction.  Even if one insert fails because it violates any constraint, then none of the tuples in the set are inserted.
