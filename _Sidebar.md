@@ -16,9 +16,10 @@
 * [[Drop]]
 * [[ERD]]
 
-## Manipulating data
+## Data manipulation
 * [[Insert]]
 * [[Delete]]
+* [[No update]]
 * [[Manual tables]]
 * [[Lookup tables]]
 
