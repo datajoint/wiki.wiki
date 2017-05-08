@@ -137,4 +137,6 @@ rig_id  : char(4)   # experimental rig
 
 Foreign keys made from the primary key cannot be nullable but may be unique.
 
+> Foreign key options are currently in development.
+
 
