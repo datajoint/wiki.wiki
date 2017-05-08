@@ -10,5 +10,5 @@ Person().drop()   # drop the Person table and all its dependent tables
 
 ```matlab
 % matlab
-drop(lab.Person)
+drop(lab.Person)  % drop the Person table and all its dependent tables
 ```
