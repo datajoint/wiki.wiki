@@ -60,7 +60,7 @@ A foreign key constraint means that a tuple in `B` cannot exist without a matchi
 
 When `B` references `A` with a foreign key, we often say that `B` *depends* on `A`.  We will therefore call `B` the dependent table and `A` the referenced table with respect to the foreign key from `B` to `A`.
 
-> Note to those already familiar with the theory of relational databases: The usage of the words "depends" and "dependency" here should not be confused with the concept of *functional dependencies* that is used to define normal forms.
+> Note to those already familiar with the theory of relational databases: The usage of the words "depends" and "dependency" here should not be confused with the unrelated concept of *functional dependencies* that is used to define normal forms.
 
 ## Referential integrity
 Foreign keys enforce the desired property of databases known as *referential integrity*.  Referential integrity enforces the constraint that no entity exists in the database without all the other entities on which it depends. An entity in relation `B` depends on an entity in relation `A` when they belong to them or are computed from them. 
