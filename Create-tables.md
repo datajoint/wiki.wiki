@@ -60,7 +60,7 @@ class Person(dj.Manual):
     '''
 ```
 
-The class will become usable after you edit the `definition` property as described in [[Data definition]].
+The class will become usable after you edit the `definition` property as described in [[Table definition]].
 
 ## Valid class names
 Note that in both MATLAB and Python, the class names must follow the CamelCase compound word notation: 
