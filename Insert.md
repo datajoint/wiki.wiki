@@ -24,5 +24,8 @@ In this case, the values must match the order of the attributes in the table.
 ## Python
 In Python, there is a separate method, `insert1` to insert one tuple and `insert` for inserting any number of tuples. 
 ```python
-lab.Person().insert1(dict(username='alice', first_name='Alice', last_name='Cooper'))
+lab.Person().insert1(
+       dict(username='alice', 
+            first_name='Alice', 
+            last_name='Cooper'))
 ```
