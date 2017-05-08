@@ -70,14 +70,36 @@ In most cases, the foreign key includes the primary key attributes of the refere
 
 The foreign key
 ```
-(new_name) ->  Table
+(new_attr) ->  Table
 ```
-renames the primary key attribute of `Table` into `new_name`.  This works if there is no ambiguity which of the primary key attributes must be renamed.  Such is the case if `Table` has only one attribute in the primary key or it only has one attribute that has not yet been included in the dependent table's definition.
+renames the primary key attribute of `Table` into `new_attr`.  This works if there is no ambiguity which of the primary key attributes must be renamed.  Such is the case if `Table` has only one attribute in the primary key or it only has one attribute that has not yet been included in the dependent table's definition.
 
 For example, the table `Experiment`, may depend on table `User` but rename the foreign key attribute into `operator` as follows
 ```
 (operator) -> User
 ```
+
+In some cases, it is not clear which attribute or attributes from the referenced table should be renamed.  Such is the case when multiple attributes are renamed or when the referenced table has multiple attributes that have not yet included.
+
+For example, a table for `Synapse` may reference the table `Cell` twice as `presynaptic` and `postsynaptic`. The table definition may appear as
+```
+# synapse between two cells
+(presynaptic) -> Cell(cell_id)
+(postsynaptic) -> Cell(cell_id)
+---
+connection_strength : double  # (pA) peak synaptic current
+```
+If the primary key of `Cell` is (`animal_id`, `slice_id`, `cell_id`), then the primary key of `Synapse` resulting from the above definition will be (`animal_id`, `slice_id`, `presynaptic`, `postsynaptic`).  The first foreign key was responsible for including the first three attributes and the second foreign key added the last.  Note that the second foreign key could just as well have been `(postsynaptic) -> Cell` with the same effect but it does not make the table definition any clearer.
+
+Note that the design of the `Synapse` table above imposes the constraint that the synapse can only be found between cells in the same animal and in the same slice.  If we wished to allow to represent synapses between cells from different slices, then we would have to rename `slice_id` as well:
+```
+# synapse between two cells
+(presynaptic_slice, presynaptic_cell) -> Cell(slice_id, cell_id)
+(postsynaptic_slice, postsynaptic_cell) -> Cell(cell_id)
+---
+connection_strength : double  # (pA) peak synaptic current
+```
+In this case, the primary key of `Synapse` will be (`animal_id`, `presynaptic_slice`, `presynaptic_cell`, `postsynaptic_slice`, `postsynaptic_cell`).
 
 
 ## Foreign key options
