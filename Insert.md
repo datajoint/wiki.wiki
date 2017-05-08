@@ -1,7 +1,7 @@
 The `insert` method of DataJoint table objects inserts rows of data into the table.
 
 ## MATLAB
-In MATLAB, the `insert` method insert any number of tuples in the form of a structure array with field attributes corresponding to the attribute names.
+In MATLAB, the `insert` method inserts any number of tuples in the form of a structure array with field attributes corresponding to the attribute names.
 
 For example,
 ```matlab
