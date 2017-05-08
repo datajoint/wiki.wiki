@@ -99,7 +99,42 @@ Note that the design of the `Synapse` table above imposes the constraint that th
 ---
 connection_strength : double  # (pA) peak synaptic current
 ```
-In this case, the primary key of `Synapse` will be (`animal_id`, `presynaptic_slice`, `presynaptic_cell`, `postsynaptic_slice`, `postsynaptic_cell`).
+In this case, the primary key of `Synapse` will be (`animal_id`, `presynaptic_slice`, `presynaptic_cell`, `postsynaptic_slice`, `postsynaptic_cell`).  This primary key still imposes the constraint that synapses can only form between cells within the same animal but may connect cells across different slices.
 
+In the ERD, renamed foreign keys are shown as red lines with an additional dot node in the middle to indicate that a renaming took place.
 
 ## Foreign key options
+Foreign keys allow the additional options `nullable` and `unique`, which can be inserted in square brackets following the arrow.
+
+For example, in the following table definition
+```
+rig_id  : char(4)   # experimental rig
+---
+-> Person
+```
+each rig belongs to a person but it does not prevent one person owning multiple rigs. 
+
+With the `nullable` option, a rig may not belong to anyone when the foreign key attributes for `Person` are set to `NULL`:
+```
+rig_id  : char(4)   # experimental rig
+---
+-> [nullable] Person
+```
+
+With the `unique` option, a person may only appear once in the entire table, which means that no one person can own more than one rig.  
+```
+rig_id  : char(4)   # experimental rig
+---
+(owner) -> [unique] Person
+```
+
+Finally with both `unique` and `nullable`, a rig may or may not be owned by anyone and each person may own up to one rig.
+```
+rig_id  : char(4)   # experimental rig
+---
+(owner) -> [unique, nullable] Person
+```
+
+Foreign keys made from the primary key cannot be nullable but may be unique.
+
+
