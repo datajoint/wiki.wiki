@@ -14,7 +14,7 @@ draw(dj.ERD(seq.Genome))
 dj.ERD(seq.Genome()).draw()
 ```
 
-This make for a boring graph since it only has one node and no edges.
+A single node makes a rather boring graph.
 
 ## Adding ERDs together
 However two graphs can be added, resulting in new graph containing the union of the sets of nodes from the two original graphs. The corresponding foreign keys will be automatically 
