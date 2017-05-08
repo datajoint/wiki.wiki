@@ -13,10 +13,14 @@
   * [[Data types]]
   * [[Primary key]]
   * [[Foreign keys]]
-* [[Insert]]
-* [[Delete]]
 * [[Drop]]
 * [[ERD]]
+
+## Manipulating data
+* [[Insert]]
+* [[Delete]]
+* [[Manual tables]]
+* [[Lookup tables]]
 
 ## Queries
 * [[Query basics]]
