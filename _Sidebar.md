@@ -26,6 +26,7 @@
 ## Queries
 * [[Query basics]]
 * [[Fetch]]
+* [[Farfetch]]
 * [[Operators]]
   * [[Restriction]]
   * [[Join]]
