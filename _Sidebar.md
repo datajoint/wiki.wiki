@@ -30,7 +30,7 @@
 * [[Operators]]
   * [[Restriction]]
   * [[Join]]
-  * [[Projection]]
+  * [[Proj]]
   * [[Union]]
   * [[Aggregate]]
 * [[Relation U]]
