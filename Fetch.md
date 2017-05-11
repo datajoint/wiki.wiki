@@ -42,7 +42,7 @@ It is often convenient to know the primary key values corresponding to attribute
 ```
 The resulting value of `keys` will be a column array of type `struct`.  This mechanism is only implemented for `fetchn`. 
 
-## Renaming and calculation
+## Rename and calculate
 In DataJoint for MATLAB, all `fetch` methods have all the same capability as the [[proj]] operator.  
 
 ```matlab
@@ -52,8 +52,19 @@ In DataJoint for MATLAB, all `fetch` methods have all the same capability as the
 See the [[proj]] operator for an in-depth description of projection.
 
 
-## Sorting the results
-To sort the result, add the additional `ORDER BY` argument to fetch
+## Sorting and limiting the results
+To sort the result, add the additional `ORDER BY` argument in `fetch` and `fetchn` methods. 
+```matlab
+% retrieve field `notes` from experiment sessions performed by Alice, sorted by session date
+notes = fetchn(experiment.Session & 'operator="alice"', 'note', 'ORDER BY (session_date)'
+```
+
+The ORDER BY argument is passed directly to SQL and follows the same syntax as the [ORDER BY clause](https://dev.mysql.com/doc/refman/5.7/en/order-by-optimization.html)
+
+Similarly, the LIMIT and OFFSET clauses can be used to limit the result to a subset of tuples.  For example, to return the top most recent sessions, one could do the following:
+```matlab
+s = fetch(experiment.Session, '*', 'ORDER BY session_date DESC', 'LIMIT 5')
+```
 
 ----
 
