@@ -3,10 +3,16 @@ Data queries in DataJoint comprise two distinct steps:
 1. Construct the relation `rel` to express the required data -- described in [[Query basics]] and [[Operators]].
 2. Fetch the data into the workspace of the host language -- described in this section.
 
+Fetch works somewhat differently between MATLAB and Python.
+
 ---
 
 # MATLAB
-## Entire relation
+## Fetch the primary key
+Without any arguments, the fetch method retrieves the primary key values of the relation in the form of a column array of [`struct`](https://www.mathworks.com/help/matlab/ref/struct.html). 
+```
+
+## Fetch entire relation
 The following command retrieves all data from the relation in the form of a column array of type [`struct`](https://www.mathworks.com/help/matlab/ref/struct.html).
 
 ```matlab
@@ -14,6 +20,7 @@ data = rel.fetch('*');
 ```
 
 ## As separate variables 
+
 ...
 ## Primary key values
 ...
