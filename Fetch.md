@@ -55,7 +55,8 @@ See the [[proj]] operator for an in-depth description of projection.
 ## Sorting and limiting the results
 To sort the result, add the additional `ORDER BY` argument in `fetch` and `fetchn` methods. 
 ```matlab
-% retrieve field `notes` from experiment sessions performed by Alice, sorted by session date
+% retrieve field `notes` from experiment sessions 
+% performed by Alice, sorted by session date
 notes = fetchn(experiment.Session & 'operator="alice"', 'note', ...
      'ORDER BY session_date'
 ```
