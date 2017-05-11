@@ -56,7 +56,8 @@ See the [[proj]] operator for an in-depth description of projection.
 To sort the result, add the additional `ORDER BY` argument in `fetch` and `fetchn` methods. 
 ```matlab
 % retrieve field `notes` from experiment sessions performed by Alice, sorted by session date
-notes = fetchn(experiment.Session & 'operator="alice"', 'note', 'ORDER BY (session_date)'
+notes = fetchn(experiment.Session & 'operator="alice"', 'note', ...
+     'ORDER BY (session_date)'
 ```
 
 The ORDER BY argument is passed directly to SQL and follows the same syntax as the [ORDER BY clause](https://dev.mysql.com/doc/refman/5.7/en/order-by-optimization.html)
