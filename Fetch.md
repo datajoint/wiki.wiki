@@ -43,7 +43,7 @@ It is often convenient to know the primary key values corresponding to attribute
 The resulting value of `keys` will be a column array of type `struct`.  This mechanism is only implemented for `fetchn`. 
 
 ## Renaming and calculation
-In DataJoint for MATLAB, all `fetch` methods have all the same capability as the [[`proj`]] operator.  
+In DataJoint for MATLAB, all `fetch` methods have all the same capability as the `[[proj]]` operator.  
 
 ```matlab
 [names, BMIs] = rel.fetchn('name', 'weight/height/height -> bmi')
