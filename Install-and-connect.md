@@ -1,24 +1,23 @@
 # MATLAB 
 1. Download or clone `datajoint-matlab` library from https://github.com/datajoint/datajoint-matlab to your datajoint installation path.
-2. If you do not know how `startup.m` works, please read the [relevant Mathworks documentation](https://www.mathworks.com/help/matlab/ref/startup.html) and make sure that it executes at the start of your matlab session.  Then add the following lines to your `startup.m`:
+2. To configure datajoint, execute the following command, replacing `/datajoint-path` with the path where you saved `datajoint-matlab`:
 ```matlab
 run '/datajoint-path/datajoint-matlab/setupDJ.m'
+```
+3. Set up the database credentials: host, username, and password as follows (replace Alice's credentials with your own):
+```matlab
 setenv DJ_USER alice
 setenv DJ_HOST alicelab.datajoint.io
 setenv DJ_PASS 'haha not my real password'
 ```
-
-Here `/datajoint-path` is the directory where you saved `datajoint-matlab`.  
-
-The last three lines set the environment variables with the database connection information -- replace them with your own credentials.  The system environment variables may be set in system configuration files and omitted from `startup.m`. 
-
-Verify that you have the latest version (3.0.0 or above):
+4. Verify that you have the latest version (3.0.0 or above):
 ```
 >> dj.version
 
 DataJoint version 3.0.0
 ```
 
+You will need to execute these commands at the beginning of each work session.  To automate this process, you might like to use the [`startup` script](https://www.mathworks.com/help/matlab/ref/startup.html).
 
 # Python
 DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https://pypi.python.org/pypi/datajoint):
@@ -32,7 +31,7 @@ Next configure the connection through datajoint's `config` object:
 ```python
 In [1]: import datajoint as dj
 DataJoint 0.4.9 (February 1, 2017)
-No configuration found. Use dj.config to configure and save the configuration. 
+No configuration found. Use `dj.config` to configure and save the configuration. 
 ```
 
 You may now set the database credentials:
