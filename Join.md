@@ -1,5 +1,5 @@
 ## Join operator `*`
-The Join operator `A * B` combines the matching information in `A` and `B`. 
+The Join operator `A * B` combines the matching information in `A` and `B`.
 The result contains all matching combinations of tuples from both arguments.
 
 ### Principles of joins
