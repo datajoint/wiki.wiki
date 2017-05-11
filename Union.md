@@ -1,5 +1,5 @@
 ## Union operator `+`
-**Warning**:  The union operator is not yet implemented -- this page serves as the specification for a future implementation.  Union is rarely needed in practice.
+> The union operator is not yet implemented -- this page serves as the specification for a future implementation.  Union is rarely needed in practice.
 
 The result of the union operator `A + B` contains all the tuples from both operands.
 
