@@ -29,10 +29,10 @@
 * [[Farfetch]]
 * [[Operators]]
   * [[Restriction]]
-  * [[Join]]
+  * [[Join]] *
   * [[Proj]]
-  * [[Union]]
-  * [[Aggregate]]
+  * [[Union]] +
+  * [[Aggr]]
 * [[Relation U]]
 * [[Query examples]]
 
