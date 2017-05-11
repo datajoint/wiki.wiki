@@ -49,6 +49,8 @@ In DataJoint for MATLAB, all `fetch` methods have all the same capability as the
 [names, BMIs] = rel.fetchn('name', 'weight/height/height -> bmi')
 ```
 
+See the [[proj]] operator for an in-depth description of projection.
+
 
 ## Sorting the results
 To sort the result, add the additional `ORDER BY` argument to fetch
