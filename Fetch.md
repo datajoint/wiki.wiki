@@ -10,6 +10,8 @@ Fetch works somewhat differently between MATLAB and Python.
 # MATLAB
 ## Fetch the primary key
 Without any arguments, the fetch method retrieves the primary key values of the relation in the form of a column array of [`struct`](https://www.mathworks.com/help/matlab/ref/struct.html). 
+```matlab
+keys = rel.fetch;
 ```
 
 ## Fetch entire relation
