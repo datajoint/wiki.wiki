@@ -5,6 +5,8 @@ Data queries in DataJoint comprise two distinct steps:
 
 Fetch works somewhat differently between MATLAB and Python.
 
+Note that tuples returned by `fetch` methods are not guaranteed to be sorted in any particular order unless specifically requested. Furthermore, the order is not guaranteed to be the same in any two queries and, unless they are wrapped in a transaction, the contents of two identical queries may change between two sequential invocations.  Therefore, if you wish to fetch matching pairs of attributes, do so in one `fetch` call.
+
 ---
 
 # MATLAB
@@ -35,10 +37,10 @@ Note that in MATLAB the object can be passed as an argument into its method so t
 ## Obtaining the primary key along with individual values
 It is often convenient to know the primary key values corresponding to attribute values retrieved by `fetchn`.  This can be done by adding another output argument to receive the key values:
 ```matlab
-# retrieve names, images, and corresponding primary key
+% retrieve names, images, and corresponding primary key values
 [names, imgs, keys] = fetchn1(rel, 'name', 'image')   
 ```
-The resulting value of `keys` will be a column array of type `struct`.
+The resulting value of `keys` will be a column array of type `struct`.  This mechanism is only implemented for `fetchn`. 
 
 ----
 
