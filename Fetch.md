@@ -68,6 +68,8 @@ Similarly, the LIMIT and OFFSET clauses can be used to limit the result to a sub
 s = fetch(experiment.Session, '*', 'ORDER BY session_date DESC', 'LIMIT 5')
 ```
 
+The limit clause is passed directly to SQL and follows the same [rules](https://dev.mysql.com/doc/refman/5.7/en/select.html)
+
 ----
 
 # Python
