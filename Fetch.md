@@ -22,10 +22,23 @@ data = rel.fetch('*');
 ```
 
 ## As separate variables 
+Two fetch methods are used to retrieve individual attributes `fetch1` and `fetchn`.  `rel.fetch1` is used when `rel` is known to contain exactly one tuple. Then the retrieved strings and blobs are retrieved unwrapped. `rel.fetchn` is used for an arbitrary number of tuples in `rel`.  In this case, strings and blobs are returned in the form of cell arrays.
 
-...
-## Primary key values
-...
+```matlab
+[name, img] = rel.fetch1('name', 'image')    % when rel has exactly one tuple
+
+[names, imgs] = rel.fetch('name', 'image')    % when rel has any number of tuples
+```
+
+Note that in MATLAB the object can be passed as an argument into its method so that `rel.fetchn(...)` is equivalent to `fetchn(rel, ...)`.  When `rel` is an expression, only the latter syntax works. 
+
+## Obtaining the primary key along with individual values
+It is often convenient to know the primary key values corresponding to attribute values retrieved by `fetchn`.  This can be done by adding another output argument to receive the key values:
+```matlab
+# retrieve names, images, and corresponding primary key
+[names, imgs, keys] = fetchn1(rel, 'name', 'image')   
+```
+The resulting value of `keys` will be a column array of type `struct`.
 
 ----
 
@@ -47,8 +60,6 @@ Furthermore, the `fetch` object can be used as a generator for loops:
 for row in rel.fetch:
    # row is a dict
 ```
-
-
 
 ## As separate variables 
 ...
