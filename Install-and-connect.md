@@ -4,7 +4,7 @@
 ```matlab
 run '/datajoint-path/datajoint-matlab/setupDJ.m'
 ```
-3. Set up the database credentials: host, username, and password as follows (replace Alice's credentials with your own):
+3. Configure the database credentials: host, username, and password as follows (replace Alice's credentials with your own):
 ```matlab
 setenv DJ_USER alice
 setenv DJ_HOST alicelab.datajoint.io
