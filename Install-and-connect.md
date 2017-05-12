@@ -30,8 +30,14 @@ And update your credentials in your startup script for the next session.
 DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https://pypi.python.org/pypi/datajoint):
 
 ```
-pip3 install datajoint
+pip install datajoint
 ```
+
+or upgrade
+
+```
+pip install --upgrade datajoint
+``` 
 
 Next configure the connection through datajoint's `config` object:
 
