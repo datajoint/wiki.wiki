@@ -19,6 +19,13 @@ DataJoint version 3.0.0
 
 You will need to execute these commands at the beginning of each work session.  To automate this process, you might like to use the [`startup` script](https://www.mathworks.com/help/matlab/ref/startup.html).
 
+To change the database password, use the following command
+```
+>> dj.setPassword('my#cool!new*psswrd')
+```
+And update your credentials in your startup script for the next session.
+
+---
 # Python
 DataJoint is implemented for Python 3.4+.  You may install it from [PyPI](https://pypi.python.org/pypi/datajoint):
 
@@ -46,21 +53,16 @@ You may leave the user or the password as `None`, in which case you will be prom
 
 Note that the system environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS` will overwrite the settings in the config file.  You can use them to set the connection credentials instead of config files.
 
-You are set!
-
-# Change the database password
-### MATLAB
-```
->> dj.setPassword('my#cool!new*psswrd')
-```
-Now update the `DJ_PASS` environment variable in your `startup.m` (or your environment) for subsequent MATLAB sessions.
-
-### Python
+To change the password, the `dj.set_password` function will walk you through the process:
 ```
 >>> dj.set_password()
 ```
-Now update 
+
+After
 ```python
 dj.config['database.password'] = 'my#cool!new*psswrd'
 ```
 and save the configuration as described above or, alternatively, update the `DJ_PASS` environment variable with the new password.
+
+You are set!
+
