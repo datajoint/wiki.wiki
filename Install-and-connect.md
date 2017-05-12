@@ -58,11 +58,9 @@ To change the password, the `dj.set_password` function will walk you through the
 >>> dj.set_password()
 ```
 
-After
+After that, update the password in the configuration and save it as described above:
 ```python
 dj.config['database.password'] = 'my#cool!new*psswrd'
+dj.config.save_local()   # or dj.config.save_global()
 ```
-and save the configuration as described above or, alternatively, update the `DJ_PASS` environment variable with the new password.
-
-You are set!
-
+If `dj.config['database.password']` is set to `NULL`, datajoint will prompt to enter the password interactive when connecting to the server. 
