@@ -22,7 +22,7 @@ insert(lab.Person, {
 In this case, the values must match the order of the attributes in the table. 
 
 ## Python
-In Python, there is a separate method, `insert1` to insert one tuple at a time.  The tuple may have the form of a python `dict` with key names matching the attribute names in the table:
+In Python, there is a separate method, `insert1` to insert one tuple at a time.  The tuple may have the form of a Python dictionary with key names matching the attribute names in the table:
 ```python
 lab.Person().insert1(
        dict(username='alice', 
@@ -33,7 +33,7 @@ or it may take the form of a sequence of values in the same order as the attribu
 ```python
 lab.Person().insert1(['alice', 'Alice', 'Cooper'])
 ```
-The inserted tuple may also take the form of a [`numpy.record`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.record.html#numpy.record) (not shown).
+The inserted tuple may also take the form of a [`numpy.record`](https://docs.scipy.org/doc/numpy/reference/generated/numpy.record.html#numpy.record).
 
 The `insert` method accepts a sequence or a generator of multiple tuples and is used to insert multiple tuples at once.
 
@@ -50,4 +50,4 @@ Inserting a set of tuples as single `insert` call differs in two ways from inser
 1. Network overhead is reduced. Network overhead can be tens of milliseconds per query.  Inserting 1000 tuples in a single `insert` call may save a few seconds over inserting them individually.
 2. The insert is performed as an all-or-nothing transaction.  Even if one insert fails because it violates any constraint, then none of the tuples in the set are inserted.
 
-However, inserting too many tuples in a single query may run against buffer size or packet size limits.  Therefore, in some cases, when inserting very large numbers of tuples, it makes sense to break them up into batches of a few hundred, for example.
+However, inserting too many tuples in a single query may run against buffer size or packet size limits of the database server.  Therefore, in some cases, when inserting very large numbers of tuples, it makes sense to break them up into batches of a few hundred, for example.
