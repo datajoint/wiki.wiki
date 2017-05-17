@@ -1,5 +1,5 @@
 ## Database access
-This section pertains to system administrators rather than regular DataJoint users.  We advise that you turn to an IT professional for configuring your server, especially for a large distributed team. However, numerous online resources exist to help you accomplish this task.  If you are collaborating with a team who already use DataJoint, simply request your database credentials and skip this section.
+This section describes the recommended practices and configurations for the database back end to the DataJoint. If you are working in or collaborating with a team who already use DataJoint, simply request your database credentials and skip this section.
 
 ## Hosting the database server
 DataJoint relies on a MySQL-compatible database server (e.g. [MySQL](https://www.mysql.com/), [MariaDB](mariadb.org), [Amazon Aurora](https://aws.amazon.com/rds/aurora/)) for all its data operations. 
