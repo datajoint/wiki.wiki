@@ -20,7 +20,7 @@ In MATLAB, renaming is done using a string: `rel('old_attr->new_attr')`.
 
 For example, let relation `rel` have attributes **`mouse`**, **`session`**, `session_date`, `stimulus`, and `behavior`.  The primary key attributes are in bold.  
 
-Then `rel.proj(animal='mouse', 'stimulus')`  (Python) and `rel.proj('mouse->animal', 'stimulus') will have attributes **`animal`**, **`session`**, and `stimulus`.
+Then `rel.proj(animal='mouse', 'stimulus')`  (Python) and `rel.proj('mouse->animal', 'stimulus')` (MATLAB) will have attributes **`animal`**, **`session`**, and `stimulus`.
 
 ## Computing
 
