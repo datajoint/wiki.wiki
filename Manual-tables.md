@@ -52,7 +52,8 @@ sex='' : enum('M', 'F', '')   # leave empty if unspecified
 %}
 classdef Animal < dj.Manual
 end
-
+```
+```matlab
 %matlab file  +experiment/Session.m
 %{
 # Experiment Session
@@ -64,10 +65,10 @@ session_date : date  # YYYY-MM-DD
 -> experiment.Anesthesia
 -> experiment.Rig
 %}
-
 classdef Session < dj.Manual
 end
-
+```
+```matlab
 % matlab file  +experiment/Scan.m
 %{
 # Two-photon imaging scan
