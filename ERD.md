@@ -46,7 +46,7 @@ draw(dj.ERD(seq.Genome))
 dj.ERD(seq.Genome()).draw()
 ```
 
-A single node makes a rather boring graph.
+A single node makes a rather boring graph but ERDs can be added together or subtracted from each other using graph algebra.
 
 ## Adding ERDs together
 However two graphs can be added, resulting in new graph containing the union of the sets of nodes from the two original graphs. The corresponding foreign keys will be automatically 
