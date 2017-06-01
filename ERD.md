@@ -1,5 +1,37 @@
-ERD stands for entity relationship diagram.  Objects of type `dj.ERD` allow visualizing portions of the data pipeline in graphical form.  Tables are depicted as nodes and foreign keys as directed edges between them.  
+ERD stands for *entity relationship diagram*.  Objects of type `dj.ERD` allow visualizing portions of the data pipeline in graphical form.  Tables are depicted as nodes and foreign keys as directed edges between them.  
 The `draw` method plots the graph.
+
+# Diagramming an entire schema
+
+## Python
+To plot the ERD for an entire schema in Python, an ERD object can be initialized with the schema object (which is normally used to decorate table objects) 
+```python
+import datajoint as dj
+schema = dj.schema('my_database', locals())
+dj.ERD(schema).draw()
+```
+
+or, alternatively an object that has the schema object as an attribute, such as the module defining a schema:
+```python
+import datajoint as dj
+import seq    # import the sequence module defining the seq database
+dj.ERD(seq).draw()   # draw the ERD
+```
+
+## MATLAB
+In MATLAB, the schema object for a package can be obtained using its `getSchema` function (See [[Create a schema]])
+
+```matlab
+% matlab
+draw(dj.ERD(seq.getSchema))   % draw the ERD
+```
+
+MATLAB provides shortcuts to plot ERD of a table neighborhood or a schema using the `erd` command:
+```matlab
+erd stimulus   % plot the ERD of the stimulus schema
+erd stimulus.Trial  % plot the neighborhood of the stimulus.Trial table
+erd stimulus experiment preprocess.Sync  % plot the stimulus and experiment schemas and the neighborhood of preprocess.Sync
+```
 
 ## Initializing with a single table
 A `dj.ERD` object can be initialized with a single table.
@@ -57,28 +89,4 @@ draw(dj.ERD(seq.Genome)+1-1+1-1)
 ```python
 # python: plot the local neighborhood of seq.Genome
 (dj.ERD(seq.Genome)+1-1+1-1).draw()
-```
-
-## Initializing with an entire schema
-To plot the ERD for an entire schema in Python, an ERD object can be initialized with schema object (which is normally used to decorate table objects) or, alternatively an object that has an attribute of containing a schema object.
-```python
-# python
-import datajoint as dj
-import seq    # import the sequence module defining the seq database 
-dj.ERD(seq).draw()   # draw the ERD
-```
-
-In MATLAB, the schema object for a package can be obtained using its `getSchema` function (See [[Create a schema]])
-
-```matlab
-% matlab
-draw(dj.ERD(seq.getSchema))   % draw the ERD
-```
-
-## MATLAB shortcuts
-MATLAB provides a shortcut to plot ERD of a table neighborhood or a schema using the `erd` command:
-```matlab
-erd stimulus   % plot the ERD of the stimulus schema
-erd stimulus.Trial  % plot the neighborhood of the stimulus.Trial table
-erd stimulus experiment preprocess.Sync  % plot the stimulus and experiment schemas and the neighborhood of preprocess.Sync
 ```
