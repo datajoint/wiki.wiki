@@ -11,6 +11,8 @@ Then `rel.proj()` will have attributes **`mouse`** and **`session`**.
 
 `rel.proj('behavior', 'stimulus')` will have attributes **`mouse`**, **`session`**, `behavior`, and `stimulus`.
 
+Renaming is often used to control the outcome of a [[join]].  For example,
+
 ## Renaming
 In addition to selecting attributes, `proj` can rename them.  Any attribute can be renamed, including primary key attributes. 
 
