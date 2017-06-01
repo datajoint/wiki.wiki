@@ -62,31 +62,35 @@ draw(dj.ERD(seq.Genome) + dj.ERD(seq.Species))
 
 ## Expanding ERDs upstream and downstream 
 Adding a number to an ERD object adds nodes downstream in the pipeline while subtracting a number from ERD object adds nodes upstream in the pipeline.
+
+Examples:
+
+Plot all the tables directly referencing seq.Genome
 ```matlab
-% matlab: plot all the tables directly referencing seq.Genome
+% matlab
 draw(dj.ERD(seq.Genome)+1)
 ```
 ```python
-# python: plot all the tables directly referencing seq.Genome
+# python
 (dj.ERD(seq.Genome)+1).draw()
 ```
 
+Plot all the tables directly referenced by seq.Genome:
 ```matlab
-% matlab: plot all the tables directly referenced by seq.Genome
+% matlab 
 draw(dj.ERD(seq.Genome)-1)
 ```
-
 ```python
-# python: plot all the tables directly referenced seq.Genome
+# python
 (dj.ERD(seq.Genome)-1).draw()
 ```
 
+Plot the local neighborhood of seq.Genome
 ```matlab
-% matlab: plot the local neighborhood of seq.Genome
+% matlab
 draw(dj.ERD(seq.Genome)+1-1+1-1)
 ```
-
 ```python
-# python: plot the local neighborhood of seq.Genome
+# python
 (dj.ERD(seq.Genome)+1-1+1-1).draw()
 ```
