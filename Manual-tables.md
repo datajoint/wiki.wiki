@@ -83,5 +83,3 @@ Matlab file `+experiment/Scan.m`
 classdef Scan < dj.Manual
 end
 ```
-
-And below is an example of populating these tables using `insert` commands.
