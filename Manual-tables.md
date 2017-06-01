@@ -20,8 +20,7 @@ class User(dj.Lookup):
 ```
 
 ```matlab
-% file +lab/User.m
-% matlab 
+% matlab:   file +lab/User.m
 %{
     # users in the lab
     username : varchar(20)   # user in the lab
