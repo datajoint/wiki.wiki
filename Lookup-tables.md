@@ -28,7 +28,7 @@ class User(dj.Lookup):
     first_name  : varchar(20)   # user first name
     last_name   : varchar(20)   # user last name
 %}
-classdef User(dj.Lookup)
+classdef User < dj.Lookup
     properties
         contents = {
             'cajal'  'Santiago' 'Cajal'
