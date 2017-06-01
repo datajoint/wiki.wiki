@@ -43,37 +43,26 @@ class Scan(dj.Manual):
 ```matlab
 % matlab  file +experiment/Animal.m
 %{
-    # information about animal 
-    animal_id : int  # animal id assigned by the lab
-    ---
-    -> experiment.Species
-    date_of_birth=null : date  # YYYY-MM-DD optional
-    sex='' : enum('M', 'F', '')   # leave empty if unspecified
+# information about animal 
+animal_id : int  # animal id assigned by the lab
+---
+-> experiment.Species
+date_of_birth=null : date  # YYYY-MM-DD optional
+sex='' : enum('M', 'F', '')   # leave empty if unspecified
 %}
 classdef Animal < dj.Manual
 end
 
-    definition = """
-    # Experiment Session
-    -> Animal
-    session  : smallint  # session number for the animal
-    --- 
-    session_date : date  # YYYY-MM-DD
-    -> User
-    -> Anesthesia
-    -> Rig
-    """
-
 %matlab file  +experiment/Session.m
 %{
-    # Experiment Session
-    -> experiment.Animal
-    session  : smallint  # session number for the animal
-    --- 
-    session_date : date  # YYYY-MM-DD
-    -> experiment.User
-    -> experiment.Anesthesia
-    -> experiment.Rig
+# Experiment Session
+-> experiment.Animal
+session  : smallint  # session number for the animal
+--- 
+session_date : date  # YYYY-MM-DD
+-> experiment.User
+-> experiment.Anesthesia
+-> experiment.Rig
 %}
 
 classdef Session < dj.Manual
@@ -81,14 +70,16 @@ end
 
 % matlab file  +experiment/Scan.m
 %{
-    # Two-photon imaging scan
-    -> experiment.Session 
-    scan : smallint  # scan number within the session
-    ---
-    -> experiment.Lens
-    laser_wavelength : decimal(5,1)  # um
-    laser_power      : decimal(4,1)  # mW    
+# Two-photon imaging scan
+-> experiment.Session 
+scan : smallint  # scan number within the session
+---
+-> experiment.Lens
+laser_wavelength : decimal(5,1)  # um
+laser_power      : decimal(4,1)  # mW    
 %}
 classdef Scan < dj.Manual
 end
 ```
+
+And below is an example of populating these tables using `insert` commands.
