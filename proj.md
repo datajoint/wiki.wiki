@@ -11,7 +11,16 @@ Then `rel.proj()` will have attributes **`mouse`** and **`session`**.
 
 `rel.proj('behavior', 'stimulus')` will have attributes **`mouse`**, **`session`**, `behavior`, and `stimulus`.
 
-Renaming is often used to control the outcome of a [[join]].  For example,
+Renaming is often used to control the outcome of a [[join]].  For example, let `rel` have attributes **`slice`**, and **`cell`**.  Then `rel * rel` will simply yield `rel`. However, 
+```python
+# python
+rel * rel.proj(other='cell')
+```
+```matlab
+% matlab
+rel * rel.proj('cell->other')
+```
+yields all ordered pairs of all cells in each slice.
 
 ## Renaming
 In addition to selecting attributes, `proj` can rename them.  Any attribute can be renamed, including primary key attributes. 
