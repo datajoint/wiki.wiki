@@ -20,8 +20,30 @@ In MATLAB, renaming is done using a string: `rel('old_attr->new_attr')`.
 
 For example, let relation `rel` have attributes **`mouse`**, **`session`**, `session_date`, `stimulus`, and `behavior`.  The primary key attributes are in bold.  
 
-Then `rel.proj(animal='mouse', 'stimulus')`  (Python) and `rel.proj('mouse->animal', 'stimulus')` (MATLAB) will have attributes **`animal`**, **`session`**, and `stimulus`.
+Then 
+```python
+# python
+rel.proj(animal='mouse', 'stimulus')
+```
+```matlab
+% matlab 
+rel.proj('mouse->animal', 'stimulus')
+```
+will have attributes **`animal`**, **`session`**, and `stimulus`.
 
-## Computing
+#### MATLAB
+  (Python) and `rel.proj('mouse->animal', 'stimulus')` (MATLAB) 
 
+## Calculations
+In addition to selecting or renaming attributes, `proj` can compute new attributes from existing ones.
 
+For example, let `rel` have attributes **`mouse`**, **`scan`**, `surface_z`, and `scan_z` and we need to obtain the new attribute `depth` computed as `scan_z - surface_z` and then restrict to `depth > 500`:
+
+```python
+# python
+rel.proj(depth='scan_z-surface_z') & 'depth > 500'
+```
+```matlab 
+% matlab 
+rel.proj('scan_z-surface_z -> depth') & 'depth > 500'
+```
