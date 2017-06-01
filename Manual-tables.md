@@ -72,13 +72,13 @@ end
 Matlab file `+experiment/Scan.m`
 ```matlab
 %{
-# Two-photon imaging scan
--> experiment.Session 
-scan : smallint  # scan number within the session
----
--> experiment.Lens
-laser_wavelength : decimal(5,1)  # um
-laser_power      : decimal(4,1)  # mW    
+  # Two-photon imaging scan
+  -> experiment.Session 
+  scan : smallint  # scan number within the session
+  ---
+  -> experiment.Lens
+  laser_wavelength : decimal(5,1)  # um
+  laser_power      : decimal(4,1)  # mW    
 %}
 classdef Scan < dj.Manual
 end
