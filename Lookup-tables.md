@@ -33,7 +33,7 @@ classdef User < dj.Lookup
         contents = {
             'cajal'  'Santiago' 'Cajal'
             'hubel'  'David'    'Hubel'
-            'wiesel' 'Torsten' 'Wiesel'
+            'wiesel' 'Torsten'  'Wiesel'
         }
     end
 end
