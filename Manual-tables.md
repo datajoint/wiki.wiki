@@ -40,36 +40,37 @@ class Scan(dj.Manual):
     """
 ```
 
+Matlab  file `+experiment/Animal.m`
 ```matlab
-% matlab  file +experiment/Animal.m
 %{
-# information about animal 
-animal_id : int  # animal id assigned by the lab
----
--> experiment.Species
-date_of_birth=null : date  # YYYY-MM-DD optional
-sex='' : enum('M', 'F', '')   # leave empty if unspecified
+  # information about animal 
+  animal_id : int  # animal id assigned by the lab
+  ---
+  -> experiment.Species
+  date_of_birth=null : date  # YYYY-MM-DD optional
+  sex='' : enum('M', 'F', '')   # leave empty if unspecified
 %}
 classdef Animal < dj.Manual
 end
 ```
+Matlab  file `+experiment/Session.m`
 ```matlab
-%matlab file  +experiment/Session.m
 %{
-# Experiment Session
--> experiment.Animal
-session  : smallint  # session number for the animal
---- 
-session_date : date  # YYYY-MM-DD
--> experiment.User
--> experiment.Anesthesia
--> experiment.Rig
+  # Experiment Session
+  -> experiment.Animal
+  session  : smallint  # session number for the animal
+  --- 
+  session_date : date  # YYYY-MM-DD
+  -> experiment.User
+  -> experiment.Anesthesia
+  -> experiment.Rig
 %}
 classdef Session < dj.Manual
 end
 ```
+
+Matlab file `+experiment/Scan.m`
 ```matlab
-% matlab file  +experiment/Scan.m
 %{
 # Two-photon imaging scan
 -> experiment.Session 
