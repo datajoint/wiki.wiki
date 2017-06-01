@@ -31,9 +31,6 @@ rel.proj('mouse->animal', 'stimulus')
 ```
 will have attributes **`animal`**, **`session`**, and `stimulus`.
 
-#### MATLAB
-  (Python) and `rel.proj('mouse->animal', 'stimulus')` (MATLAB) 
-
 ## Calculations
 In addition to selecting or renaming attributes, `proj` can compute new attributes from existing ones.
 
@@ -47,3 +44,5 @@ rel.proj(depth='scan_z-surface_z') & 'depth > 500'
 % matlab 
 rel.proj('scan_z-surface_z -> depth') & 'depth > 500'
 ```
+
+Calculations are passed to SQL and are not parsed by DataJoint.  For available function, you may refer to MySQL documentation https://dev.mysql.com/doc/refman/5.7/en/functions.html.  
