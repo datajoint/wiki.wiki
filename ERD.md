@@ -1,6 +1,10 @@
 ERD stands for *entity relationship diagram*.  Objects of type `dj.ERD` allow visualizing portions of the data pipeline in graphical form.  Tables are depicted as nodes and foreign keys as directed edges between them.  
 The `draw` method plots the graph.
 
+# Diagram notation
+Consider the following ERD
+[[https://github.com/dimitri-yatsenko/andrew-multipatch/blob/master/erd.png]]
+
 # Diagramming an entire schema
 
 ## Python
