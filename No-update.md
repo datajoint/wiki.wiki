@@ -1,0 +1,1 @@
+To preserve data integrity, DataJoint does not provide an **update** operator that is often offered by other database languages.  All data manipulations are performed by inserting or deleting tuples from tables.
