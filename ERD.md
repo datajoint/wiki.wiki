@@ -5,6 +5,12 @@ The `draw` method plots the graph.
 Consider the following ERD
 [[https://github.com/dimitri-yatsenko/andrew-multipatch/blob/master/erd.png]]
 
+DataJoint uses the following conventions: 
+* Tables are indicated as nodes in the graph.  The corresponding class name is indicated by each node.
+* [[Table tiers]] are indicated as colors and symbols: Lookup=gray asterisk, Manual=green square, Imported=blue circle,  Computed=red star, Part=black dot.  The names of [[part tables]] are indicated in a smaller font.
+* [[Foreign keys]] are indicated as edges in the graph.
+* Foreign keys made from the primary key are indicated as solid lines 
+
 # Diagramming an entire schema
 
 ## Python
