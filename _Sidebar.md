@@ -34,7 +34,6 @@
   * [[Union]] +
   * [[Aggr]]
 * [[Relation U]]
-* [[Query examples]]
 
 ## Computation
 * [[Automatic computation]]
