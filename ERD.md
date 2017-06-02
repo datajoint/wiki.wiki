@@ -69,7 +69,7 @@ Adding a number to an ERD object adds nodes downstream in the pipeline while sub
 
 Examples:
 
-Plot all the tables directly referencing seq.Genome
+Plot all the tables directly referencing `seq.Genome`:
 ```matlab
 % matlab
 draw(dj.ERD(seq.Genome)+1)
@@ -79,7 +79,7 @@ draw(dj.ERD(seq.Genome)+1)
 (dj.ERD(seq.Genome)+1).draw()
 ```
 
-Plot all the tables directly referenced by seq.Genome:
+Plot all the tables directly referenced by `seq.Genome`:
 ```matlab
 % matlab 
 draw(dj.ERD(seq.Genome)-1)
@@ -89,7 +89,7 @@ draw(dj.ERD(seq.Genome)-1)
 (dj.ERD(seq.Genome)-1).draw()
 ```
 
-Plot the local neighborhood of seq.Genome
+Plot the local neighborhood of `seq.Genome`
 ```matlab
 % matlab
 draw(dj.ERD(seq.Genome)+1-1+1-1)
