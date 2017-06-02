@@ -8,8 +8,11 @@ Consider the following ERD
 DataJoint uses the following conventions: 
 * Tables are indicated as nodes in the graph.  The corresponding class name is indicated by each node.
 * [[Data tiers]] are indicated as colors and symbols: Lookup=gray asterisk, Manual=green square, Imported=blue circle,  Computed=red star, Part=black dot.  The names of [[part tables]] are indicated in a smaller font.
-* [[Foreign keys]] are indicated as edges in the graph.
-* Foreign keys made from the primary key are indicated as solid lines 
+* [[Foreign keys]] are indicated as edges in the graph and always directed downward, forming a *directed acyclic graph*.
+* Foreign keys contained within the primary key are indicated as solid lines.  This means that the referenced table becomes part of the primary key of the dependent table.
+* Foreign keys that are outside the primary key are indicated by dashed lines. 
+* If the primary key of the dependent table has no other attributes besides the foreign key, the foreign key is a thick solid line, indicating a 1:{0,1} relationship. 
+* Foreign keys made without renaming the foreign key attributes are in black whereas foreign keys that rename the attributes are indicated in red.  This includes renamed foreign keys within the primary key (solid line) or outside (dashed line).
 
 # Diagramming an entire schema
 
@@ -20,7 +23,6 @@ import datajoint as dj
 schema = dj.schema('my_database', locals())
 dj.ERD(schema).draw()
 ```
-
 or, alternatively an object that has the schema object as an attribute, such as the module defining a schema:
 ```python
 import datajoint as dj
