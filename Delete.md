@@ -12,7 +12,7 @@ del(tuning.VonMises)
 tuning.VonMises().delete()
 ```
 
-Delete the contents from the same table for mouse 1010.
+Delete the contents from the same table for mouse 1010:
 ```matlab
 %matlab
 del(tuning.VonMises & 'mouse=1010')
@@ -21,3 +21,6 @@ del(tuning.VonMises & 'mouse=1010')
 #python
 (tuning.VonMises() & 'mouse=1010').delete()
 ```
+
+## Deleting from part tables
+[[Part tables]] prohibit direct deletion. The only way to delete from a part table is to delete from its master.
