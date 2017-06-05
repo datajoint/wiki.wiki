@@ -13,8 +13,8 @@
   * [[Data types]]
   * [[Primary key]]
   * [[Foreign keys]]
-* [[Manual tables]]
 * [[Lookup tables]]
+* [[Manual tables]]
 * [[Drop]]
 * [[ERD]]
 
