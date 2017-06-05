@@ -13,6 +13,8 @@
   * [[Data types]]
   * [[Primary key]]
   * [[Foreign keys]]
+* [[Manual tables]]
+* [[Lookup tables]]
 * [[Drop]]
 * [[ERD]]
 
@@ -20,8 +22,6 @@
 * [[Insert]]
 * [[Delete]]
 * [[No update]]
-* [[Manual tables]]
-* [[Lookup tables]]
 
 ## Queries
 * [[Query basics]]
